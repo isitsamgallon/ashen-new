@@ -24,7 +24,7 @@
 > ##### Appearances
 > | Type | Stat |
 > | :----: | --- |
-> | First Mention  |  <span><span><a class="internal-link" href="Session Notes/09 Dangerous Deities/Session 70.md" data-href="Session Notes/09 Dangerous Deities/Session 70.md" aria-label="Session Notes/09 Dangerous Deities/Session 70.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Session 70</a></span></span> |
+> | First Mention  |  <span><span><a class="internal-link" href="Session Notes/09 Dangerous Deities/Session 68.md" data-href="Session Notes/09 Dangerous Deities/Session 68.md" aria-label="Session Notes/09 Dangerous Deities/Session 68.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Session 68</a></span></span> |
 > | Last Mention |  <span><span><a class="internal-link" href="Session Notes/09 Dangerous Deities/Session 71.md" data-href="Session Notes/09 Dangerous Deities/Session 71.md" aria-label="Session Notes/09 Dangerous Deities/Session 71.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Session 71</a></span></span> |
 
 #INFORMATION_MISSING_OR_OUT-OF-DATE 

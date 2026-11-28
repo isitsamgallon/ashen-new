@@ -1,6 +1,31 @@
 ---
-{"dg-publish":true,"permalink":"/named-characters-and-beasts/important-characters/galen-verix/","tags":["NPC","Important"],"updated":"2026-06-28T20:34:29.521+01:00","dg-note-properties":{"tags":["NPC","Important"],"type":"important","Nation":"The Dawn Empire","town":"Dawnhaven","Status":"It's Complicated","age":"Adult","race":"Human","gender":"Male","icon":"vip","faction":null,"aliases":["The Emperor"],"role":null,"pronouns":null}}
+{"dg-publish":true,"permalink":"/named-characters-and-beasts/important-characters/galen-verix/","tags":["NPC","Important"],"updated":"2026-11-28T14:50:39.883+00:00","dg-note-properties":{"tags":["NPC","Important"],"type":"important","Nation":"The Dawn Empire","town":"Dawnhaven","Status":"Dead","age":"Adult","race":"Human","gender":"Male","icon":"vip","faction":["The Dawn Empire"],"aliases":["The Emperor"],"role":"Emperor of The Dawn Empire","pronouns":"He/ Him","":null}}
 ---
+
+> [!infobox]
+> #  Galen Verix ‡
+> ![Galen Verix Portrait.png](/img/user/Admin/Attachments/Galen%20Verix%20Portrait.png)
+> ###### General Information
+> | Type | Stat |
+> | :----: | --- |
+> | Type  | NPC |
+> | Pronouns | He/ Him |
+> | Occupation | Emperor of The Dawn Empire |
+> | Associated Groups | The Dawn Empire |
+> | Race | Human |
+> | Age | Adult |
+> | Languages | Common | 
+> | Nationality | The Dawn Empire | 
+> | Residence | Dawnhaven | 
+> ###### Status
+> | Type | Stat |
+> | :----: | --- |
+> | Status  | Dead |
+> ##### Appearances
+> | Type | Stat |
+> | :----: | --- |
+> | First Mention  |  [[Session Notes/03 The Worst Diplomates/Session 15\|Session 15]] |
+> | Last Mention |  <span><span><a class="internal-link" href="Session Notes/03 The Worst Diplomates/Session 21.md" data-href="Session Notes/03 The Worst Diplomates/Session 21.md" aria-label="Session Notes/03 The Worst Diplomates/Session 21.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Session 21</a></span></span> |
 
 
 ### Overview

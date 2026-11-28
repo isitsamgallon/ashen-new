@@ -1,18 +1,18 @@
 ---
-{"dg-publish":true,"permalink":"/named-characters-and-beasts/important-characters/ebis-daro/","tags":["NPC","Important"],"updated":"2026-07-24T14:16:16.389+01:00","dg-note-properties":{"tags":["NPC","Important"],"Nation":"Unknown/Unclear","type":"important","Status":"Alive","town":"Unknown/Unclear","age":"Adult","race":null,"gender":null,"icon":"vip","faction":["Unknown"],"aliases":["Ebis"],"role":"BBEG (?)","pronouns":"Unknown"}}
+{"dg-publish":true,"permalink":"/named-characters-and-beasts/important-characters/ebis-daro/","tags":["NPC","Important"],"updated":"2026-11-28T14:34:08.325+00:00","dg-note-properties":{"tags":["NPC","Important"],"Nation":"Unknown/Unclear","type":"important","Status":"Alive","town":"Unknown/Unclear","age":"Adult","race":"Unknown","gender":"Male","icon":"vip","faction":["Unknown"],"aliases":["Ebis"],"role":"BBEG","pronouns":"Unknown"}}
 ---
 
 > [!infobox]
 > #  Ebis Daro
-> ![ImagePlaceholder.png](/img/user/Admin/Attachments/ImagePlaceholder.png)
+> ![Ebis Daro Portrait.png](/img/user/Admin/Attachments/Ebis%20Daro%20Portrait.png)
 > ###### General Information
 > | Type | Stat |
 > | :----: | --- |
 > | Type  | NPC |
 > | Pronouns | Unknown |
-> | Occupation | BBEG (?) |
+> | Occupation | BBEG |
 > | Associated Groups | Unknown |
-> | Race | `=this.race` |
+> | Race | Unknown |
 > | Age | Adult |
 > | Languages | Common | 
 > | Nationality | Unknown/Unclear | 
@@ -25,7 +25,7 @@
 > | Type | Stat |
 > | :----: | --- |
 > | First Mention  |  [[Session Notes/03 The Worst Diplomates/Session 15\|Session 15]] |
-> | Last Mention |  <span><span><a class="internal-link" href="Session Notes/09 Dangerous Deities/Session 67.md" data-href="Session Notes/09 Dangerous Deities/Session 67.md" aria-label="Session Notes/09 Dangerous Deities/Session 67.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Session 67</a></span></span> |
+> | Last Mention |  <span><span><a class="internal-link" href="Session Notes/08 Gutenous Guardians/Session 66.md" data-href="Session Notes/08 Gutenous Guardians/Session 66.md" aria-label="Session Notes/08 Gutenous Guardians/Session 66.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Session 66</a></span></span> |
 
 
 ### Overview

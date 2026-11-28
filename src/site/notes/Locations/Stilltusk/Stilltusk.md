@@ -17,9 +17,9 @@
 >   | File                                                  | Discovery Status |
 >  | ----------------------------------------------------- | ---------------- |
 >  | [[Locations/Stilltusk/Oathcrag\|Oathcrag]]         | Undiscovered     |
->  | [[Locations/Stilltusk/Drumscar\|Drumscar]]         | Undiscovered     |
 >  | [[Locations/Stilltusk/Ironhowl\|Ironhowl]]         | Undiscovered     |
 >  | [[Locations/Stilltusk/Kragh-Mordun\|Kragh-Mordun]] | Undiscovered     |
+>  | [[Locations/Stilltusk/Drumscar\|Drumscar]]         | Undiscovered     |
 >  
 { .block-language-dataview}
 

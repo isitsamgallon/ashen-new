@@ -1,20 +1,20 @@
 ---
-{"dg-publish":true,"permalink":"/named-characters-and-beasts/important-characters/kaelis-ignithar/","tags":["Important","NPC"],"updated":"2026-02-20T15:45:16.309+00:00","dg-note-properties":{"tags":["Important","NPC"],"Nation":"Unknown/Unclear","town":"Unknown/Unclear","age":"Ancient","race":"Fire Genasi","gender":"Male","Status":"Alive","icon":"vip","faction":["Brotherhood Of The Sun"],"aliases":["Kaelis"],"role":null,"pronouns":null}}
+{"dg-publish":true,"permalink":"/named-characters-and-beasts/important-characters/kaelis-ignithar/","tags":["Important","NPC"],"updated":"2026-11-28T15:08:51.540+00:00","dg-note-properties":{"tags":["Important","NPC"],"Nation":"Unknown/Unclear","town":"Unknown/Unclear","age":"Ancient","race":"Fire Genasi","gender":"Male","Status":"Alive","icon":"vip","faction":["Brotherhood Of The Sun"],"aliases":["Kaelis"],"role":"Brotherhood of The Sun Leader","pronouns":"He/ Him"}}
 ---
 
 
 ### Overview  
-Kaelis Ignithar was a legendary fire genasi arcanist from the final era of the Grayfall Empire. Renowned for his revolutionary mastery of pyromancy and his role in shaping modern magical theory, Kaelis remains a pivotal figure in the history of arcane scholarship. He is credited with the creation and codification of many foundational fire spells and the authorship of _The Pyromantic Codex_, a seminal work still studied today. His fate remains unknown following the fall of Grayfall, but his legacy continues to burn across the magical world.
+Kaelis Ignithar was a legendary fire genasi arcanist from the final era of the [[History & Events/Grayfall Empire\|Grayfall Empire]]. Renowned for his revolutionary mastery of pyromancy and his role in shaping modern magical theory, Kaelis remains a pivotal figure in the history of arcane scholarship. He is credited with the creation and codification of many foundational fire spells and the authorship of _The Pyromantic Codex_, a seminal work still studied today. His fate remains unknown following the fall of Grayfall, but his legacy continues to burn across the magical world.
 
 ### Early Life  
-Kaelis was born in the Ember Wastes to a nomadic fire genasi tribe. Raised amid searing heat and shifting dunes, he demonstrated a natural affinity for flame manipulation from an early age. Seen by many as a living ember of divine power, Kaelis left the desert in pursuit of greater knowledge, eventually arriving at the dwarven-ruled Grayfall Empire.
+Kaelis was born in the Ember Wastes to a nomadic fire genasi tribe. Raised amid searing heat and shifting dunes, he demonstrated a natural affinity for flame manipulation from an early age. Seen by many as a living ember of divine power, Kaelis left [[Locations/The Desert/The Desert\|the desert]] in pursuit of greater knowledge, eventually arriving at the dwarven-ruled [[History & Events/Grayfall Empire\|Grayfall Empire]].
 
 ### Rise in Grayfall  
 Upon reaching Grayfall, Kaelis encountered both admiration and suspicion. While dwarves respected fire’s forging strength, they distrusted its volatility. Determined to redefine fire’s place in the arcane arts, Kaelis joined the Grand Academy of Grayfall. His unprecedented innovations in pyromancy soon caught the eye of Emperor Thalgrim Ironheart.
 
 Kaelis's influence led to the development of powerful magical forges and fire-based weaponry, cementing his role as a vital asset to the empire. He systematised fire magic into a disciplined school of arcana, writing _The Pyromantic Codex_, which remains a foundational text in magical education. Notable spells attributed to him include:
 
-- **Fireball**
+- **[[Admin/Spells/Fireball\|Fireball]]**
 - **Firebolt**
 - **Fire Storm**
 

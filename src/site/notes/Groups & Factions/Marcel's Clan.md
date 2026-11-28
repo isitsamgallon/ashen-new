@@ -19,8 +19,8 @@
 >  | ------------------------------------------------------- | ------ | ------- | ----------- |
 >  | [[Named Characters & Beasts/The Ear\|The Ear]]       | Male   | Unknown | Vampire     |
 >  | [[Named Characters & Beasts/The Eyes\|The Eyes]]     | Female | Unknown | Vampire/Fae |
->  | [[Named Characters & Beasts/The Hand\|The Hand]]     | Male   | Unknown | Vampire     |
 >  | [[Named Characters & Beasts/The Mouth\|The Mouth]]   | Male   | Unknown | Vampire     |
+>  | [[Named Characters & Beasts/The Hand\|The Hand]]     | Male   | Unknown | Vampire     |
 >  | [[Named Characters & Beasts/The Manner\|The Manner]] | Female | Unknown | Vampire/Fae |
 >  
 { .block-language-dataview}

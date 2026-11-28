@@ -1,10 +1,10 @@
 ---
-{"dg-publish":true,"permalink":"/named-characters-and-beasts/important-characters/haldir-heleyarus/","tags":["NPC","Important"],"updated":"2026-07-24T14:28:49.324+01:00","dg-note-properties":{"tags":["NPC","Important"],"type":["important"],"Nation":["Strixhaven"],"town":"Strixhaven Residential Area","Status":"Alive","age":"Adult","race":"Human","gender":"Male","icon":"vip","faction":"Strixhaven","aliases":["Haldir"],"role":"Headteacher at Stixhaven University","pronouns":"He/ Him"}}
+{"dg-publish":true,"permalink":"/named-characters-and-beasts/important-characters/haldir-heleyarus/","tags":["NPC","Important"],"updated":"2026-11-28T15:06:19.939+00:00","dg-note-properties":{"tags":["NPC","Important"],"type":["important"],"Nation":["Strixhaven"],"town":"Strixhaven Residential Area","Status":"Alive","age":"Adult","race":"Human","gender":"Male","icon":"vip","faction":"Strixhaven","aliases":["Haldir"],"role":"Headteacher at Stixhaven University","pronouns":"He/ Him"}}
 ---
 
 > [!infobox]
 > #  Haldir Heleyarus
-> ![ImagePlaceholder.png](/img/user/Admin/Attachments/ImagePlaceholder.png)
+> ![Haldir Heleyarus portrait.png](/img/user/Admin/Attachments/Haldir%20Heleyarus%20portrait.png)
 > ###### General Information
 > | Type | Stat |
 > | :----: | --- |
@@ -17,7 +17,7 @@
 > | Languages | Common | 
 > | Nationality | Strixhaven | 
 > | Residence | Strixhaven Residential Area | 
-> | Relationship | [[Named Characters & Beasts/Important Characters/PC Backstory Characters/Professor Varitan Leotoris †\|Professor Varitan Leotoris †]] (Boss), [[The Party/Dead/Chenris Tallfellow ‡\|Chenris Tallfellow ‡]] (Former Student) |
+> | Relationship | [[Named Characters & Beasts/Important Characters/PC Backstory Characters/Professor Varitan Leotoris †\|Professor Varitan Leotoris †]] (Employee), [[The Party/Dead/Chenris Tallfellow ‡\|Chenris Tallfellow ‡]] (Former Student) |
 > ###### Status
 > | Type | Stat |
 > | :----: | --- |
@@ -26,7 +26,7 @@
 > | Type | Stat |
 > | :----: | --- |
 > | First Mention  |  <span><span><a class="internal-link" href="Session Notes/08 Gutenous Guardians/Session 65.md" data-href="Session Notes/08 Gutenous Guardians/Session 65.md" aria-label="Session Notes/08 Gutenous Guardians/Session 65.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Session 65</a></span></span> |
-> | Last Mention |  <span><span><a class="internal-link" href="Session Notes/07 Winter Warriors/Session 59.md" data-href="Session Notes/07 Winter Warriors/Session 59.md" aria-label="Session Notes/07 Winter Warriors/Session 59.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Session 59</a></span></span> |
+> | Last Mention |  <span><span><a class="internal-link" href="Session Notes/08 Gutenous Guardians/Session 64.md" data-href="Session Notes/08 Gutenous Guardians/Session 64.md" aria-label="Session Notes/08 Gutenous Guardians/Session 64.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Session 64</a></span></span> |
  
 ### Overview
 Haldir Heleyarus  is a figure of profound magical ability and immense age, responsible for maintaining the global portal network and the magical protections of Strixhaven. 

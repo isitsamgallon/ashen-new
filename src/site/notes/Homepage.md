@@ -295,11 +295,11 @@ This is a read-only version of the Ashen Campaign Vault, designed to make findin
 
 
 ### Recently Modified
-- [[Homepage\|Homepage]]
-- [[Admin/Gallery Images\|Gallery Images]]
-- [[Gallery\|Gallery]]
-- [[The Party/Aiden Knight\|Aiden Knight]]
-- [[Session Notes/04 Ignatius Beckons/Session 34\|Session 34]]
+- [[Named Characters & Beasts/Important Characters/Kaelis Ignithar\|Kaelis Ignithar]]
+- [[Named Characters & Beasts/Important Characters/Haldir Heleyarus\|Haldir Heleyarus]]
+- [[Named Characters & Beasts/Important Characters/Galen Verix ‡\|Galen Verix ‡]]
+- [[Named Characters & Beasts/Important Characters/Ebis Daro\|Ebis Daro]]
+- [[Locations/Ehobel/Ehobel\|Ehobel]]
 
 { .block-language-dataview}
 
@@ -319,13 +319,13 @@ This is a read-only version of the Ashen Campaign Vault, designed to make findin
 | Note                                                                 | Date of Tagging    |
 | -------------------------------------------------------------------- | ------------------ |
 | [[Session Notes/04 Ignatius Beckons/Session 35\|Session 35]]      | November 13, 2026  |
+| [[Locations/The Deadlands/Marcel's Crypt\|Marcel's Crypt]]        | November 13, 2026  |
+| [[Locations/OFC/Blackwall/Better Blackwall\|Better Blackwall]]    | November 13, 2026  |
+| [[Locations/OFC/Blackwall/Blackwall\|Blackwall]]                  | November 13, 2026  |
 | [[Named Characters & Beasts/Important Characters/Marcel\|Marcel]] | August 11, 2026    |
 | [[Named Characters & Beasts/Alfred Go Fish\|Alfred Go Fish]]      | June 06, 2026      |
 | [[Groups & Factions/Marcel's Clan\|Marcel's Clan]]                | September 10, 2026 |
 | [[Groups & Factions/Crimson Vanguard\|Crimson Vanguard]]          | August 28, 2026    |
-| [[Locations/The Deadlands/Marcel's Crypt\|Marcel's Crypt]]        | November 13, 2026  |
-| [[Locations/OFC/Blackwall/Blackwall\|Blackwall]]                  | November 13, 2026  |
-| [[Locations/OFC/Blackwall/Better Blackwall\|Better Blackwall]]    | November 13, 2026  |
 | [[Gods & Heralds/Seraphina/Divine Harpies\|Divine Harpies]]       | August 28, 2026    |
 
 { .block-language-dataview}

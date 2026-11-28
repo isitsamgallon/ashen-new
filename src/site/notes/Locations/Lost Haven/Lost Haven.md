@@ -19,9 +19,9 @@
 >   | File                                                               | Discovery Status |
 >  | ------------------------------------------------------------------ | ---------------- |
 >  | [[Locations/Lost Haven/Hunter's Quarters\|Hunter's Quarters]]   | Discovered       |
+>  | [[Locations/Lost Haven/Lost Haven\|Lost Haven]]                 | Discovered       |
 >  | [[Locations/Lost Haven/Luminara\|Luminara]]                     | Discovered       |
 >  | [[Locations/Lost Haven/Siltwater Slums\|Siltwater Slums]]       | Discovered       |
->  | [[Locations/Lost Haven/Lost Haven\|Lost Haven]]                 | Discovered       |
 >  | [[Locations/Lost Haven/The Laughing Miner\|The Laughing Miner]] | Discovered       |
 >  
 { .block-language-dataview}
