@@ -22,25 +22,25 @@
 > | File                                                                                  | Discovery Status |
 >| ------------------------------------------------------------------------------------- | ---------------- |
 >| [[Locations/The Dawn Empire/Baytown\|Baytown]]                                     | Discovered       |
->| [[Locations/The Dawn Empire/Dusthall\|Dusthall]]                                   | Discovered       |
->| [[Locations/The Dawn Empire/Dawnhaven/Dawnhaven\|Dawnhaven]]                       | Discovered       |
->| [[Locations/The Dawn Empire/Dawnhaven/The Dawnhaven Crypts\|The Dawnhaven Crypts]] | Discovered       |
->| [[Locations/The Dawn Empire/Dawnhaven/The Silent Shade\|The Silent Shade]]         | Discovered       |
 >| [[Locations/The Dawn Empire/Cliffhall\|Cliffhall]]                                 | Discovered       |
+>| [[Locations/The Dawn Empire/Dawnhaven/The Dawnhaven Crypts\|The Dawnhaven Crypts]] | Discovered       |
+>| [[Locations/The Dawn Empire/Dawnhaven/Dawnhaven\|Dawnhaven]]                       | Discovered       |
+>| [[Locations/The Dawn Empire/Dawnhaven/The Silent Shade\|The Silent Shade]]         | Discovered       |
+>| [[Locations/The Dawn Empire/Dusthall\|Dusthall]]                                   | Discovered       |
 >| [[Locations/The Dawn Empire/Dustwood\|Dustwood]]                                   | Discovered       |
->| [[Locations/The Dawn Empire/Fairset Port\|Fairset Port]]                           | Discovered       |
 >| [[Locations/The Dawn Empire/Ironfalls\|Ironfalls]]                                 | Undiscovered     |
->| [[Locations/The Dawn Empire/Newhall\|Newhall]]                                     | Undiscovered     |
 >| [[Locations/The Dawn Empire/Farpost\|Farpost]]                                     | Discovered       |
+>| [[Locations/The Dawn Empire/Newhall\|Newhall]]                                     | Undiscovered     |
+>| [[Locations/The Dawn Empire/Fairset Port\|Fairset Port]]                           | Discovered       |
 >| [[Locations/The Dawn Empire/Oceanvale\|Oceanvale]]                                 | Discovered       |
->| [[Locations/The Dawn Empire/Rosehost\|Rosehost]]                                   | Undiscovered     |
->| [[Locations/The Dawn Empire/Old Earthgrog\|Old Earthgrog]]                         | Discovered       |
 >| [[Locations/The Dawn Empire/Steelwick/Iron Forge\|Iron Forge]]                     | Discovered       |
 >| [[Locations/The Dawn Empire/Steelwick/Steelwick\|Steelwick]]                       | Discovered       |
->| [[Locations/The Dawn Empire/Oak's Rest\|Oak's Rest]]                               | Undiscovered     |
+>| [[Locations/The Dawn Empire/Old Earthgrog\|Old Earthgrog]]                         | Discovered       |
 >| [[Locations/The Dawn Empire/The Dawn Empire\|The Dawn Empire]]                     | Discovered       |
->| [[Locations/The Dawn Empire/The All-Father Temple\|The All-Father Temple]]         | Discovered       |
 >| [[Locations/The Dawn Empire/Wyvern Cave\|Wyvern Cave]]                             | Discovered       |
+>| [[Locations/The Dawn Empire/Rosehost\|Rosehost]]                                   | Undiscovered     |
+>| [[Locations/The Dawn Empire/Oak's Rest\|Oak's Rest]]                               | Undiscovered     |
+>| [[Locations/The Dawn Empire/The All-Father Temple\|The All-Father Temple]]         | Discovered       |
 >
 { .block-language-dataview}
 
@@ -62,8 +62,9 @@ The home nation of the [[Other Information/Races/Human\|Humans]] in [[Locations/
 | [[Named Characters & Beasts/Lord Ulan †\|Lord Ulan †]]                                                                         | Steelwick             | Dead   |
 | [[Named Characters & Beasts/Lil Boat Boy\|Lil Boat Boy]]                                                                       | Baytown               | Alive  |
 | [[Named Characters & Beasts/Just Jack\|Just Jack]]                                                                             | Newhall               | Alive  |
-| [[Named Characters & Beasts/Jerek The Smooth †\|Jerek The Smooth †]]                                                           | Dawnhaven             | Dead   |
 | [[Named Characters & Beasts/Important Characters/Velthis\|Velthis]]                                                            | Dawnhaven             | Alive  |
+| [[Named Characters & Beasts/Important Characters/Galen Verix ‡\|Galen Verix ‡]]                                                | Dawnhaven             | Dead   |
+| [[Named Characters & Beasts/Jerek The Smooth †\|Jerek The Smooth †]]                                                           | Dawnhaven             | Dead   |
 | [[Named Characters & Beasts/Historically Significant  Characters/Grayfall Empire Characters/Redmund Verix †\|Redmund Verix †]] | Dawnhaven             | Dead   |
 | [[Named Characters & Beasts/Derek The Brave\|Derek The Brave]]                                                                 | Steelwick             | Alive  |
 | [[Named Characters & Beasts/Deputy Bridges\|Deputy Bridges]]                                                                   | Newhall               | Alive  |
@@ -71,7 +72,6 @@ The home nation of the [[Other Information/Races/Human\|Humans]] in [[Locations/
 | [[Named Characters & Beasts/Captain Junior\|Captain Junior]]                                                                   | Dustwood              | Alive  |
 | [[Named Characters & Beasts/Captain Brookes\|Captain Brookes]]                                                                 | Newhall               | Alive  |
 | [[Named Characters & Beasts/Boris Johnson\|Boris Johnson]]                                                                     | Steelwick             | Alive  |
-| [[Named Characters & Beasts/Important Characters/Galen Verix ‡\|Galen Verix ‡]]                                                | Dawnhaven             | Dead   |
 
 { .block-language-dataview}
 

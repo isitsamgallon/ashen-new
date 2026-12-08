@@ -19,19 +19,19 @@
 >  | [[Locations/Goldpass Bridge\|Goldpass Bridge]]                          | Discovered       |
 >  | [[Locations/Ehobel/Yren\|Yren]]                                         | Discovered       |
 >  | [[Locations/Ehobel/Vulwin Slave Company\|Vulwin Slave Company]]         | Undiscovered     |
->  | [[Locations/Ehobel/Renabel\|Renabel]]                                   | Undiscovered     |
 >  | [[Locations/Ehobel/Saleh Tower\|Saleh Tower]]                           | Discovered       |
->  | [[Locations/Ehobel/Nas Anor\|Nas Anor]]                                 | Discovered       |
+>  | [[Locations/Ehobel/Renabel\|Renabel]]                                   | Undiscovered     |
 >  | [[Locations/Ehobel/Jassin Slave Company\|Jassin Slave Company]]         | Undiscovered     |
+>  | [[Locations/Ehobel/Nas Anor\|Nas Anor]]                                 | Discovered       |
+>  | [[Locations/Ehobel/Irs Thalor\|Irs Thalor]]                             | Undiscovered     |
+>  | [[Locations/Ehobel/Ishnmel/Wooden Hearth Inn\|Wooden Hearth Inn]]       | Discovered       |
 >  | [[Locations/Ehobel/Ishnmel/The Tower of Ishnmel\|The Tower of Ishnmel]] | Discovered       |
 >  | [[Locations/Ehobel/Ishnmel/Ishnmel\|Ishnmel]]                           | Discovered       |
->  | [[Locations/Ehobel/Ishnmel/Wooden Hearth Inn\|Wooden Hearth Inn]]       | Discovered       |
->  | [[Locations/Ehobel/Irs Thalor\|Irs Thalor]]                             | Undiscovered     |
 >  | [[Locations/Ehobel/Horith Tower\|Horith Tower]]                         | Undiscovered     |
 >  | [[Locations/Ehobel/Enelion/Enelion\|Enelion]]                           | Discovered       |
 >  | [[Locations/Ehobel/Enelion/Enelion Town Inn\|Enelion Town Inn]]         | Discovered       |
->  | [[Locations/Ehobel/Cyran Slave Company\|Cyran Slave Company]]           | Discovered       |
 >  | [[Locations/Ehobel/Caalona\|Caalona]]                                   | Discovered       |
+>  | [[Locations/Ehobel/Cyran Slave Company\|Cyran Slave Company]]           | Discovered       |
 >  
 { .block-language-dataview}
 

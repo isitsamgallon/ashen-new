@@ -25,7 +25,7 @@
 > | Type | Stat |
 > | :----: | --- |
 > | First Mention  |  [[Session Notes/03 The Worst Diplomates/Session 15\|Session 15]] |
-> | Last Mention |  <span><span><a class="internal-link" href="Session Notes/03 The Worst Diplomates/Session 21.md" data-href="Session Notes/03 The Worst Diplomates/Session 21.md" aria-label="Session Notes/03 The Worst Diplomates/Session 21.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Session 21</a></span></span> |
+> | Last Mention |  <span><span><a class="internal-link" href="Session Notes/06 Urban Legends/Session 49.md" data-href="Session Notes/06 Urban Legends/Session 49.md" aria-label="Session Notes/06 Urban Legends/Session 49.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Session 49</a></span></span> |
 
 
 ### Overview

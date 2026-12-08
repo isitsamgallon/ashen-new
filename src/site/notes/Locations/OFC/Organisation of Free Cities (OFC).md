@@ -18,8 +18,8 @@
 >  | --------------------------------------------------------------- | ---------------- |
 >  | [[Locations/OFC/Twopines Estate\|Twopines Estate]]           | Discovered       |
 >  | [[Locations/OFC/The Inchling Kingdom\|The Inchling Kingdom]] | Discovered       |
->  | [[Locations/OFC/Whitespire/Whitespire\|Whitespire]]          | Discovered       |
 >  | [[Locations/OFC/Whitespire/The Pyramid\|The Pyramid]]        | Discovered       |
+>  | [[Locations/OFC/Whitespire/Whitespire\|Whitespire]]          | Discovered       |
 >  | [[Locations/OFC/Silkhorn\|Silkhorn]]                         | Discovered       |
 >  | [[Locations/OFC/Foxtail Orchards\|Foxtail Orchards]]         | Discovered       |
 >  | [[Locations/OFC/Firebranch Range\|Firebranch Range]]         | Discovered       |

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/homepage/","title":"Homepage","hideInGraph":true,"pinned":true,"tags":["gardenEntry"],"updated":"2026-11-21T12:44:31.350+00:00","dg-note-properties":{"obsidianUIMode":null,"title":"Homepage","cssclasses":null,"banner":"Admin/Attachments/TarotBanner.jpg"}}
+{"dg-publish":true,"permalink":"/homepage/","title":"Homepage","hideInGraph":true,"pinned":true,"tags":["gardenEntry"],"updated":"2026-12-08T19:26:25.551+00:00","dg-note-properties":{"obsidianUIMode":null,"title":"Homepage","cssclasses":null,"banner":"Admin/Attachments/TarotBanner.jpg","banner_y":"50.0%"}}
 ---
 
 
@@ -231,6 +231,7 @@ This is a read-only version of the Ashen Campaign Vault, designed to make findin
 ### Sessions
 | Session                                                           | Saga                          | Summary                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 | ----------------------------------------------------------------- | ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [[Session Notes/Session 72\|Session 72]]                       | 9th Saga - Dangerous Deities  | The session is still being written by Rowan.                                                                                                                                                                                                                                                                                                                                                                                                             |
 | [[Session Notes/09 Dangerous Deities/Session 71\|Session 71]]  | 9th Saga - Dangerous Deities  | Halfbie and Mordecai (in Drache's body) satisfied Marcel's demands to restore everyone to their proper bodies, and the party departed with Selene, a powerful vampire mutant, only to discover Marcel's contract might not be what it seems. Halfbie had a revelatory nightmare involving Somnora, and the party explored an ancient vampire temple where they found cursed gold and journals suggesting Marcel was once a patron of forbidden research. |
 | [[Session Notes/09 Dangerous Deities/Session 70\|Session 70]]  | 9th Saga - Dangerous Deities  | After signing Marcel's contract, the party discovered the vampire lord had drained his entire clan, and Viktor lost a leg after provoking him. A chaotic body-swap ensued when Halfbie found a shadow sword that allowed Marcel to possess them, forcing the party to fight to restore Halfbie's body before escaping.                                                                                                                                   |
 | [[Session Notes/09 Dangerous Deities/Session 69\|Session 69]]  | 9th Saga - Dangerous Deities  | The party escaped the vampire horde into hidden tunnels beneath the church, led by a group of deformed vampires called The Hand, The Ears, The Eyes, The Mouth, and The Manner, who took them to meet Marcel. After Korrigan cursed Drache into entering Marcel's chamber, the awakened Vampire Lord forced the party to sign a magical contract binding them to kill Vaelrith.                                                                          |
@@ -240,7 +241,6 @@ This is a read-only version of the Ashen Campaign Vault, designed to make findin
 | [[Session Notes/08 Gutenous Guardians/Session 65\|Session 65]] | 8th Saga - Gutenous Guardians | The party grappled with the aftermath of Myst and the unnamed New Gods' death, with Halfbie struggling under Chenris's control while Mordecai and Halfbie spoke through song and puppet theater. As Viktor bargained with Chenris for information about Haldir's plans, Ebis Daro detected the scrying attempt and launched an assault on Blackwall with an Ash Spawn army and the terrifying aspect.                                                    |
 | [[Session Notes/08 Gutenous Guardians/Session 64\|Session 64]] | 8th Saga - Gutenous Guardians | Halfbie loses their memories and briefly abandons the party, eventually rediscovering the truth through a surreal psychic encounter, while Mordecai uncovers Denola’s killer within Greg’s Bakery. As chaos erupts with a destroyed tower and a dying New God, the party is forced into a brutal decision, sacrificing a child to save countless lives.                                                                                                  |
 | [[Session Notes/08 Gutenous Guardians/Session 63\|Session 63]] | 8th Saga - Gutenous Guardians | The party took Cas on a field trip to a prophetic bakery and a pub, where they joined the Merchants' Guild, before returning home to find Halfbie's room covered in more magical equations. A tense interrogation of Chenris under truth spells revealed little about his plans, then Halfbie woke up with total amnesia, and the party discovered Denola's dead body in the town square.                                                                |
-| [[Session Notes/08 Gutenous Guardians/Session 62\|Session 62]] | 8th Saga - Gutenous Guardians | The party returned to Blackwall with a million gold and a new commander, Kase, only to discover the three "New God" children now living in the tower. As Halfbie sleepwalked into covering their room with indecipherable magical theorems, Drache made a fey pact in his dreams, and Mordecai bonded with Cas, accepting her for who she is rather than trying to "fix" her.                                                                            |
 
 { .block-language-dataview}
 
@@ -295,20 +295,20 @@ This is a read-only version of the Ashen Campaign Vault, designed to make findin
 
 
 ### Recently Modified
+- [[Session Notes/Session 72\|Session 72]]
+- [[Homepage\|Homepage]]
 - [[Named Characters & Beasts/Important Characters/Kaelis Ignithar\|Kaelis Ignithar]]
 - [[Named Characters & Beasts/Important Characters/Haldir Heleyarus\|Haldir Heleyarus]]
 - [[Named Characters & Beasts/Important Characters/Galen Verix ‡\|Galen Verix ‡]]
-- [[Named Characters & Beasts/Important Characters/Ebis Daro\|Ebis Daro]]
-- [[Locations/Ehobel/Ehobel\|Ehobel]]
 
 { .block-language-dataview}
 
 ### Recently Created
+- [[Session Notes/Session 72\|Session 72]]
 - [[Locations/The Merrihollows/Tiller's Rest\|Tiller's Rest]]
 - [[Locations/The Merrihollows/Wickshire\|Wickshire]]
 - [[Locations/The Merrihollows/Brindleby\|Brindleby]]
 - [[Locations/Luminarch Concord/Veyrhold\|Veyrhold]]
-- [[Locations/Luminarch Concord/Elyndor's Gate\|Elyndor's Gate]]
 
 { .block-language-dataview}
 
@@ -318,14 +318,15 @@ This is a read-only version of the Ashen Campaign Vault, designed to make findin
 ### Tagged as Having Incomplete Or Out-of-Date Information
 | Note                                                                 | Date of Tagging    |
 | -------------------------------------------------------------------- | ------------------ |
+| [[Session Notes/Session 72\|Session 72]]                          | December 08, 2026  |
 | [[Session Notes/04 Ignatius Beckons/Session 35\|Session 35]]      | November 13, 2026  |
+| [[Groups & Factions/Marcel's Clan\|Marcel's Clan]]                | September 10, 2026 |
+| [[Groups & Factions/Crimson Vanguard\|Crimson Vanguard]]          | August 28, 2026    |
+| [[Named Characters & Beasts/Important Characters/Marcel\|Marcel]] | August 11, 2026    |
+| [[Named Characters & Beasts/Alfred Go Fish\|Alfred Go Fish]]      | June 06, 2026      |
 | [[Locations/The Deadlands/Marcel's Crypt\|Marcel's Crypt]]        | November 13, 2026  |
 | [[Locations/OFC/Blackwall/Better Blackwall\|Better Blackwall]]    | November 13, 2026  |
 | [[Locations/OFC/Blackwall/Blackwall\|Blackwall]]                  | November 13, 2026  |
-| [[Named Characters & Beasts/Important Characters/Marcel\|Marcel]] | August 11, 2026    |
-| [[Named Characters & Beasts/Alfred Go Fish\|Alfred Go Fish]]      | June 06, 2026      |
-| [[Groups & Factions/Marcel's Clan\|Marcel's Clan]]                | September 10, 2026 |
-| [[Groups & Factions/Crimson Vanguard\|Crimson Vanguard]]          | August 28, 2026    |
 | [[Gods & Heralds/Seraphina/Divine Harpies\|Divine Harpies]]       | August 28, 2026    |
 
 { .block-language-dataview}
