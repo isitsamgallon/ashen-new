@@ -231,7 +231,7 @@ This is a read-only version of the Ashen Campaign Vault, designed to make findin
 ### Sessions
 | Session                                                           | Saga                          | Summary                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 | ----------------------------------------------------------------- | ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [[Session Notes/Session 72\|Session 72]]                       | 9th Saga - Dangerous Deities  | The session is still being written by Rowan.                                                                                                                                                                                                                                                                                                                                                                                                             |
+| [[Session Notes/09 Dangerous Deities/Session 72\|Session 72]]  | 9th Saga - Dangerous Deities  | The session is still being written by Rowan.                                                                                                                                                                                                                                                                                                                                                                                                             |
 | [[Session Notes/09 Dangerous Deities/Session 71\|Session 71]]  | 9th Saga - Dangerous Deities  | Halfbie and Mordecai (in Drache's body) satisfied Marcel's demands to restore everyone to their proper bodies, and the party departed with Selene, a powerful vampire mutant, only to discover Marcel's contract might not be what it seems. Halfbie had a revelatory nightmare involving Somnora, and the party explored an ancient vampire temple where they found cursed gold and journals suggesting Marcel was once a patron of forbidden research. |
 | [[Session Notes/09 Dangerous Deities/Session 70\|Session 70]]  | 9th Saga - Dangerous Deities  | After signing Marcel's contract, the party discovered the vampire lord had drained his entire clan, and Viktor lost a leg after provoking him. A chaotic body-swap ensued when Halfbie found a shadow sword that allowed Marcel to possess them, forcing the party to fight to restore Halfbie's body before escaping.                                                                                                                                   |
 | [[Session Notes/09 Dangerous Deities/Session 69\|Session 69]]  | 9th Saga - Dangerous Deities  | The party escaped the vampire horde into hidden tunnels beneath the church, led by a group of deformed vampires called The Hand, The Ears, The Eyes, The Mouth, and The Manner, who took them to meet Marcel. After Korrigan cursed Drache into entering Marcel's chamber, the awakened Vampire Lord forced the party to sign a magical contract binding them to kill Vaelrith.                                                                          |
@@ -280,8 +280,8 @@ This is a read-only version of the Ashen Campaign Vault, designed to make findin
 | [[Books, Documents & Artefacts/Unnamed Book on the History of The Black Tower\|Unnamed Book on the History of The Black Tower]]                           | Low              | [[Locations/OFC/Blackwall/The Black Tower\|The Black Tower]]                       | July 31, 2025 |
 | [[Books, Documents & Artefacts/Unnamed Book on The Ashen Pantheon\|Unnamed Book on The Ashen Pantheon]]                                                   | Low              | [[Locations/OFC/Blackwall/The Black Tower\|The Black Tower]]                       | July 31, 2025 |
 | [[Books, Documents & Artefacts/The Tale of The Dreamer & The Wanderer\|The Tale of The Dreamer & The Wanderer]]                                           | Low              | Unknown                                                                               | July 31, 2025 |
-| [[Books, Documents & Artefacts/The Rebel Who Walked the Glade\|The Rebel Who Walked the Glade]]                                                           | Low              | Unknown                                                                               | July 31, 2025 |
 | [[Books, Documents & Artefacts/The Loneliest Dragon\|The Loneliest Dragon]]                                                                               | Low              | [[Locations/OFC/Organisation of Free Cities (OFC)\|OFC]]                           | July 31, 2025 |
+| [[Books, Documents & Artefacts/The Rebel Who Walked the Glade\|The Rebel Who Walked the Glade]]                                                           | Low              | Unknown                                                                               | July 31, 2025 |
 | [[Books, Documents & Artefacts/Poems from the Sand Dunes\|Poems from the Sand Dunes]]                                                                     | Low              | [[Locations/OFC/Whitespire/The Pyramid\|The Pyramid]]                              | July 31, 2025 |
 | [[Books, Documents & Artefacts/Mousebert & the Emperor's Folly\|Mousebert & the Emperor's Folly]]                                                         | Low              | [[Locations/Ehobel/Enelion/Enelion Town Inn\|Enelion Town Inn]]                    | July 31, 2025 |
 | [[Books, Documents & Artefacts/An Incomplete Guide to the Gods\|An Incomplete Guide to the Gods]]                                                         | Low              | [[Locations/OFC/Blackwall/The Black Tower\|The Black Tower]]                       | July 31, 2025 |
@@ -295,20 +295,20 @@ This is a read-only version of the Ashen Campaign Vault, designed to make findin
 
 
 ### Recently Modified
-- [[Session Notes/Session 72\|Session 72]]
+- [[README\|README]]
+- [[Named Characters & Beasts/Important Characters/Issac Bennett\|Issac Bennett]]
+- [[Session Notes/09 Dangerous Deities/Session 72\|Session 72]]
 - [[Homepage\|Homepage]]
 - [[Named Characters & Beasts/Important Characters/Kaelis Ignithar\|Kaelis Ignithar]]
-- [[Named Characters & Beasts/Important Characters/Haldir Heleyarus\|Haldir Heleyarus]]
-- [[Named Characters & Beasts/Important Characters/Galen Verix ‡\|Galen Verix ‡]]
 
 { .block-language-dataview}
 
 ### Recently Created
-- [[Session Notes/Session 72\|Session 72]]
+- [[README\|README]]
+- [[Named Characters & Beasts/Important Characters/Issac Bennett\|Issac Bennett]]
+- [[Session Notes/09 Dangerous Deities/Session 72\|Session 72]]
 - [[Locations/The Merrihollows/Tiller's Rest\|Tiller's Rest]]
 - [[Locations/The Merrihollows/Wickshire\|Wickshire]]
-- [[Locations/The Merrihollows/Brindleby\|Brindleby]]
-- [[Locations/Luminarch Concord/Veyrhold\|Veyrhold]]
 
 { .block-language-dataview}
 
@@ -316,18 +316,19 @@ This is a read-only version of the Ashen Campaign Vault, designed to make findin
 
 
 ### Tagged as Having Incomplete Or Out-of-Date Information
-| Note                                                                 | Date of Tagging    |
-| -------------------------------------------------------------------- | ------------------ |
-| [[Session Notes/Session 72\|Session 72]]                          | December 08, 2026  |
-| [[Session Notes/04 Ignatius Beckons/Session 35\|Session 35]]      | November 13, 2026  |
-| [[Groups & Factions/Marcel's Clan\|Marcel's Clan]]                | September 10, 2026 |
-| [[Groups & Factions/Crimson Vanguard\|Crimson Vanguard]]          | August 28, 2026    |
-| [[Named Characters & Beasts/Important Characters/Marcel\|Marcel]] | August 11, 2026    |
-| [[Named Characters & Beasts/Alfred Go Fish\|Alfred Go Fish]]      | June 06, 2026      |
-| [[Locations/The Deadlands/Marcel's Crypt\|Marcel's Crypt]]        | November 13, 2026  |
-| [[Locations/OFC/Blackwall/Better Blackwall\|Better Blackwall]]    | November 13, 2026  |
-| [[Locations/OFC/Blackwall/Blackwall\|Blackwall]]                  | November 13, 2026  |
-| [[Gods & Heralds/Seraphina/Divine Harpies\|Divine Harpies]]       | August 28, 2026    |
+| Note                                                                               | Date of Tagging    |
+| ---------------------------------------------------------------------------------- | ------------------ |
+| [[Session Notes/09 Dangerous Deities/Session 72\|Session 72]]                   | December 08, 2026  |
+| [[Session Notes/04 Ignatius Beckons/Session 35\|Session 35]]                    | November 13, 2026  |
+| [[Named Characters & Beasts/Important Characters/Marcel\|Marcel]]               | August 11, 2026    |
+| [[Named Characters & Beasts/Important Characters/Issac Bennett\|Issac Bennett]] | December 08, 2026  |
+| [[Named Characters & Beasts/Alfred Go Fish\|Alfred Go Fish]]                    | June 06, 2026      |
+| [[Locations/The Deadlands/Marcel's Crypt\|Marcel's Crypt]]                      | November 13, 2026  |
+| [[Locations/OFC/Blackwall/Blackwall\|Blackwall]]                                | November 13, 2026  |
+| [[Locations/OFC/Blackwall/Better Blackwall\|Better Blackwall]]                  | November 13, 2026  |
+| [[Gods & Heralds/Seraphina/Divine Harpies\|Divine Harpies]]                     | August 28, 2026    |
+| [[Groups & Factions/Marcel's Clan\|Marcel's Clan]]                              | September 10, 2026 |
+| [[Groups & Factions/Crimson Vanguard\|Crimson Vanguard]]                        | August 28, 2026    |
 
 { .block-language-dataview}
 >[!Recite]  Get the most out of DND

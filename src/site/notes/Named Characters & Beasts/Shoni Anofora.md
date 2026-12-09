@@ -24,8 +24,8 @@
 > ##### Appearances
 > | Type | Stat |
 > | :----: | --- |
-> | First Mention  |  <span><span><a class="internal-link" href="Session Notes/07 Winter Warriors/Session 59.md" data-href="Session Notes/07 Winter Warriors/Session 59.md" aria-label="Session Notes/07 Winter Warriors/Session 59.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Session 59</a></span></span> |
-> | Last Mention |  <span><span><a class="internal-link" href="Session Notes/08 Gutenous Guardians/Session 62.md" data-href="Session Notes/08 Gutenous Guardians/Session 62.md" aria-label="Session Notes/08 Gutenous Guardians/Session 62.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Session 62</a></span></span> |
+> | First Mention  |  <span><span><a class="internal-link" href="Session Notes/04 Ignatius Beckons/Session 35.md" data-href="Session Notes/04 Ignatius Beckons/Session 35.md" aria-label="Session Notes/04 Ignatius Beckons/Session 35.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Session 35</a></span></span> |
+> | Last Mention |  <span><span><a class="internal-link" href="Session Notes/04 Ignatius Beckons/Session 37.md" data-href="Session Notes/04 Ignatius Beckons/Session 37.md" aria-label="Session Notes/04 Ignatius Beckons/Session 37.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Session 37</a></span></span> |
 
 
 
