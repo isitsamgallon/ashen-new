@@ -147,7 +147,7 @@ Below is a lost of all locations found within the campaign. The Majority of the 
 ### [[Locations/The Deadlands/The Deadlands\|The Deadlands]]
 | §                                                                       | City Type       | Discovery Status |
 | ----------------------------------------------------------------------- | --------------- | ---------------- |
-| [[Locations/The Deadlands/Celui D'origine\|Celui D'origine]]         | Unknown/Unclear | Undiscovered     |
+| [[Locations/The Deadlands/Celui D'origine\|Celui D'origine]]         | Unknown/Unclear | Discovered       |
 | [[Locations/The Deadlands/l'Ombre Dépravée\|l'Ombre Dépravée]]       | Unknown/Unclear | Discovered       |
 | [[Locations/The Deadlands/la Baroud D'honneur\|la Baroud D'honneur]] | Unknown/Unclear | Undiscovered     |
 | [[Locations/The Deadlands/La Garde De Nuit\|La Garde De Nuit]]       | Unknown/Unclear | Undiscovered     |

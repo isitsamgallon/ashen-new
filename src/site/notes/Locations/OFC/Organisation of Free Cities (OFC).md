@@ -16,10 +16,10 @@
 >  ##### Cities & Towns 
 >   | File                                                            | Discovery Status |
 >  | --------------------------------------------------------------- | ---------------- |
->  | [[Locations/OFC/Twopines Estate\|Twopines Estate]]           | Discovered       |
->  | [[Locations/OFC/The Inchling Kingdom\|The Inchling Kingdom]] | Discovered       |
 >  | [[Locations/OFC/Whitespire/Whitespire\|Whitespire]]          | Discovered       |
 >  | [[Locations/OFC/Whitespire/The Pyramid\|The Pyramid]]        | Discovered       |
+>  | [[Locations/OFC/Twopines Estate\|Twopines Estate]]           | Discovered       |
+>  | [[Locations/OFC/The Inchling Kingdom\|The Inchling Kingdom]] | Discovered       |
 >  | [[Locations/OFC/Silkhorn\|Silkhorn]]                         | Discovered       |
 >  | [[Locations/OFC/Foxtail Orchards\|Foxtail Orchards]]         | Discovered       |
 >  | [[Locations/OFC/Firebranch Range\|Firebranch Range]]         | Discovered       |
@@ -71,21 +71,21 @@ During one of the illusions in [[Gods & Heralds/Chronovorus/The Black Woods\|The
 ### Notable NPCs
 | File                                                                                                                                      | Home Town        | Status  |
 | ----------------------------------------------------------------------------------------------------------------------------------------- | ---------------- | ------- |
+| [[The Party/Other Party Members/Steve Ulan\|Steve Ulan]]                                                                               | Steelwick        | Alive   |
 | [[Named Characters & Beasts/Sage Billington\|Sage Billington]]                                                                         | Inchling Village | Alive   |
 | [[Named Characters & Beasts/Parsley Billington\|Parsley Billington]]                                                                   | Inchling Village | Alive   |
 | [[Named Characters & Beasts/Oregano Billington †\|Oregano Billington †]]                                                               | Inchling Village | Dead    |
 | [[Named Characters & Beasts/Mr Placebo\|Mr Placebo]]                                                                                   | Blackwall        | Alive   |
 | [[Named Characters & Beasts/Jane\|Jane]]                                                                                               | Blackwall        | Dead    |
-| [[Named Characters & Beasts/Greg\|Greg]]                                                                                               | Blackwall        | Alive   |
 | [[Named Characters & Beasts/Historically Significant  Characters/The Sundering Characters/Caden SteelBreaker †\|Caden SteelBreaker †]] | Blackwall        | Dead    |
 | [[Named Characters & Beasts/Historically Significant  Characters/Agolin Winterbor\|Agolin Winterbor]]                                  | Blackwall        | Alive   |
+| [[Named Characters & Beasts/Greg\|Greg]]                                                                                               | Blackwall        | Alive   |
 | [[Named Characters & Beasts/Freya Knight\|Freya Knight]]                                                                               | Whitespire       | Unknown |
 | [[Named Characters & Beasts/Dill Billington\|Dill Billington]]                                                                         | Inchling Village | Alive   |
 | [[Named Characters & Beasts/Cumin Billington\|Cumin Billington]]                                                                       | Inchling Village | Alive   |
 | [[Named Characters & Beasts/Captain Bridges\|Captain Bridges]]                                                                         | Silkhorn         | Alive   |
 | [[Named Characters & Beasts/Big Dave\|Big Dave]]                                                                                       | Inchling Village | Alive   |
 | [[Named Characters & Beasts/Azel †\|Azel †]]                                                                                           | Silkhorn         | Dead    |
-| [[The Party/Other Party Members/Steve Ulan\|Steve Ulan]]                                                                               | Steelwick        | Alive   |
 
 { .block-language-dataview}
 

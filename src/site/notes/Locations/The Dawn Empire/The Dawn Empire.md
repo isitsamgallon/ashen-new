@@ -22,25 +22,25 @@
 > | File                                                                                  | Discovery Status |
 >| ------------------------------------------------------------------------------------- | ---------------- |
 >| [[Locations/The Dawn Empire/Baytown\|Baytown]]                                     | Discovered       |
+>| [[Locations/The Dawn Empire/Cliffhall\|Cliffhall]]                                 | Discovered       |
 >| [[Locations/The Dawn Empire/Dawnhaven/Dawnhaven\|Dawnhaven]]                       | Discovered       |
 >| [[Locations/The Dawn Empire/Dawnhaven/The Dawnhaven Crypts\|The Dawnhaven Crypts]] | Discovered       |
 >| [[Locations/The Dawn Empire/Dawnhaven/The Silent Shade\|The Silent Shade]]         | Discovered       |
->| [[Locations/The Dawn Empire/Cliffhall\|Cliffhall]]                                 | Discovered       |
 >| [[Locations/The Dawn Empire/Dusthall\|Dusthall]]                                   | Discovered       |
 >| [[Locations/The Dawn Empire/Dustwood\|Dustwood]]                                   | Discovered       |
 >| [[Locations/The Dawn Empire/Fairset Port\|Fairset Port]]                           | Discovered       |
 >| [[Locations/The Dawn Empire/Farpost\|Farpost]]                                     | Discovered       |
->| [[Locations/The Dawn Empire/Oak's Rest\|Oak's Rest]]                               | Undiscovered     |
->| [[Locations/The Dawn Empire/Newhall\|Newhall]]                                     | Undiscovered     |
->| [[Locations/The Dawn Empire/Oceanvale\|Oceanvale]]                                 | Discovered       |
 >| [[Locations/The Dawn Empire/Ironfalls\|Ironfalls]]                                 | Undiscovered     |
->| [[Locations/The Dawn Empire/Steelwick/Iron Forge\|Iron Forge]]                     | Discovered       |
->| [[Locations/The Dawn Empire/Steelwick/Steelwick\|Steelwick]]                       | Discovered       |
+>| [[Locations/The Dawn Empire/Newhall\|Newhall]]                                     | Undiscovered     |
+>| [[Locations/The Dawn Empire/Oak's Rest\|Oak's Rest]]                               | Undiscovered     |
+>| [[Locations/The Dawn Empire/Oceanvale\|Oceanvale]]                                 | Discovered       |
 >| [[Locations/The Dawn Empire/Old Earthgrog\|Old Earthgrog]]                         | Discovered       |
 >| [[Locations/The Dawn Empire/Rosehost\|Rosehost]]                                   | Undiscovered     |
+>| [[Locations/The Dawn Empire/Steelwick/Iron Forge\|Iron Forge]]                     | Discovered       |
+>| [[Locations/The Dawn Empire/Steelwick/Steelwick\|Steelwick]]                       | Discovered       |
 >| [[Locations/The Dawn Empire/The All-Father Temple\|The All-Father Temple]]         | Discovered       |
->| [[Locations/The Dawn Empire/The Dawn Empire\|The Dawn Empire]]                     | Discovered       |
 >| [[Locations/The Dawn Empire/Wyvern Cave\|Wyvern Cave]]                             | Discovered       |
+>| [[Locations/The Dawn Empire/The Dawn Empire\|The Dawn Empire]]                     | Discovered       |
 >
 { .block-language-dataview}
 
@@ -56,8 +56,8 @@ The home nation of the [[Other Information/Races/Human\|Humans]] in [[Locations/
 | [[Named Characters & Beasts/Serek The Quick\|Serek The Quick]]                                                                 | Dawnhaven             | Alive  |
 | [[Named Characters & Beasts/Paul\|Paul]]                                                                                       | Old Earthgrog         | Alive  |
 | [[Named Characters & Beasts/Mistrel †\|Mistrel †]]                                                                             | Steelwick             | Dead   |
-| [[Named Characters & Beasts/Mau\|Mau]]                                                                                         | Dawnhaven             | Alive  |
 | [[Named Characters & Beasts/Merek The Wise\|Merek The Wise]]                                                                   | Steelwick             | Alive  |
+| [[Named Characters & Beasts/Mau\|Mau]]                                                                                         | Dawnhaven             | Alive  |
 | [[Named Characters & Beasts/Malin\|Malin]]                                                                                     | The All Father Temple | Alive  |
 | [[Named Characters & Beasts/Lord Ulan †\|Lord Ulan †]]                                                                         | Steelwick             | Dead   |
 | [[Named Characters & Beasts/Lil Boat Boy\|Lil Boat Boy]]                                                                       | Baytown               | Alive  |

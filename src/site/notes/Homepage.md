@@ -280,8 +280,8 @@ This is a read-only version of the Ashen Campaign Vault, designed to make findin
 | [[Books, Documents & Artefacts/Unnamed Book on the History of The Black Tower\|Unnamed Book on the History of The Black Tower]]                           | Low              | [[Locations/OFC/Blackwall/The Black Tower\|The Black Tower]]                       | July 31, 2025 |
 | [[Books, Documents & Artefacts/Unnamed Book on The Ashen Pantheon\|Unnamed Book on The Ashen Pantheon]]                                                   | Low              | [[Locations/OFC/Blackwall/The Black Tower\|The Black Tower]]                       | July 31, 2025 |
 | [[Books, Documents & Artefacts/The Tale of The Dreamer & The Wanderer\|The Tale of The Dreamer & The Wanderer]]                                           | Low              | Unknown                                                                               | July 31, 2025 |
-| [[Books, Documents & Artefacts/The Loneliest Dragon\|The Loneliest Dragon]]                                                                               | Low              | [[Locations/OFC/Organisation of Free Cities (OFC)\|OFC]]                           | July 31, 2025 |
 | [[Books, Documents & Artefacts/The Rebel Who Walked the Glade\|The Rebel Who Walked the Glade]]                                                           | Low              | Unknown                                                                               | July 31, 2025 |
+| [[Books, Documents & Artefacts/The Loneliest Dragon\|The Loneliest Dragon]]                                                                               | Low              | [[Locations/OFC/Organisation of Free Cities (OFC)\|OFC]]                           | July 31, 2025 |
 | [[Books, Documents & Artefacts/Poems from the Sand Dunes\|Poems from the Sand Dunes]]                                                                     | Low              | [[Locations/OFC/Whitespire/The Pyramid\|The Pyramid]]                              | July 31, 2025 |
 | [[Books, Documents & Artefacts/Mousebert & the Emperor's Folly\|Mousebert & the Emperor's Folly]]                                                         | Low              | [[Locations/Ehobel/Enelion/Enelion Town Inn\|Enelion Town Inn]]                    | July 31, 2025 |
 | [[Books, Documents & Artefacts/An Incomplete Guide to the Gods\|An Incomplete Guide to the Gods]]                                                         | Low              | [[Locations/OFC/Blackwall/The Black Tower\|The Black Tower]]                       | July 31, 2025 |
@@ -295,11 +295,11 @@ This is a read-only version of the Ashen Campaign Vault, designed to make findin
 
 
 ### Recently Modified
-- [[README\|README]]
-- [[Named Characters & Beasts/Important Characters/Issac Bennett\|Issac Bennett]]
+- [[Locations/The Deadlands/Celui D'origine\|Celui D'origine]]
 - [[Session Notes/09 Dangerous Deities/Session 72\|Session 72]]
-- [[Homepage\|Homepage]]
-- [[Named Characters & Beasts/Important Characters/Kaelis Ignithar\|Kaelis Ignithar]]
+- [[Admin/Templates/New Session\|New Session]]
+- [[Other Information/Races/Dragonborn\|Dragonborn]]
+- [[README\|README]]
 
 { .block-language-dataview}
 
@@ -318,7 +318,7 @@ This is a read-only version of the Ashen Campaign Vault, designed to make findin
 ### Tagged as Having Incomplete Or Out-of-Date Information
 | Note                                                                               | Date of Tagging    |
 | ---------------------------------------------------------------------------------- | ------------------ |
-| [[Session Notes/09 Dangerous Deities/Session 72\|Session 72]]                   | December 08, 2026  |
+| [[Session Notes/09 Dangerous Deities/Session 72\|Session 72]]                   | December 12, 2026  |
 | [[Session Notes/04 Ignatius Beckons/Session 35\|Session 35]]                    | November 13, 2026  |
 | [[Named Characters & Beasts/Important Characters/Marcel\|Marcel]]               | August 11, 2026    |
 | [[Named Characters & Beasts/Important Characters/Issac Bennett\|Issac Bennett]] | December 08, 2026  |
@@ -326,9 +326,9 @@ This is a read-only version of the Ashen Campaign Vault, designed to make findin
 | [[Locations/The Deadlands/Marcel's Crypt\|Marcel's Crypt]]                      | November 13, 2026  |
 | [[Locations/OFC/Blackwall/Blackwall\|Blackwall]]                                | November 13, 2026  |
 | [[Locations/OFC/Blackwall/Better Blackwall\|Better Blackwall]]                  | November 13, 2026  |
-| [[Gods & Heralds/Seraphina/Divine Harpies\|Divine Harpies]]                     | August 28, 2026    |
 | [[Groups & Factions/Marcel's Clan\|Marcel's Clan]]                              | September 10, 2026 |
 | [[Groups & Factions/Crimson Vanguard\|Crimson Vanguard]]                        | August 28, 2026    |
+| [[Gods & Heralds/Seraphina/Divine Harpies\|Divine Harpies]]                     | August 28, 2026    |
 
 { .block-language-dataview}
 >[!Recite]  Get the most out of DND

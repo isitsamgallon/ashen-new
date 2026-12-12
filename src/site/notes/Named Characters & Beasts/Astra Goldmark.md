@@ -25,8 +25,8 @@
 > ##### Appearances
 > | Type | Stat |
 > | :----: | --- |
-> | First Mention  |  <span><span><a class="internal-link" href="Session Notes/07 Winter Warriors/Session 57.md" data-href="Session Notes/07 Winter Warriors/Session 57.md" aria-label="Session Notes/07 Winter Warriors/Session 57.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Session 57</a></span></span> |
-> | Last Mention |  <span><span><a class="internal-link" href="Session Notes/07 Winter Warriors/Session 56.md" data-href="Session Notes/07 Winter Warriors/Session 56.md" aria-label="Session Notes/07 Winter Warriors/Session 56.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Session 56</a></span></span> |
+> | First Mention  |  <span><span><a class="internal-link" href="Session Notes/07 Winter Warriors/Session 61.md" data-href="Session Notes/07 Winter Warriors/Session 61.md" aria-label="Session Notes/07 Winter Warriors/Session 61.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Session 61</a></span></span> |
+> | Last Mention |  <span><span><a class="internal-link" href="Session Notes/07 Winter Warriors/Session 60.md" data-href="Session Notes/07 Winter Warriors/Session 60.md" aria-label="Session Notes/07 Winter Warriors/Session 60.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Session 60</a></span></span> |
 
 
 ### Overview

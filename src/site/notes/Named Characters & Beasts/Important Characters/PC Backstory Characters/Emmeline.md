@@ -25,8 +25,8 @@
 > ##### Appearances
 > | Type | Stat |
 > | :----: | --- |
-> | First Mention  |  <span><span><a class="internal-link" href="Session Notes/04 Ignatius Beckons/Session 37.md" data-href="Session Notes/04 Ignatius Beckons/Session 37.md" aria-label="Session Notes/04 Ignatius Beckons/Session 37.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Session 37</a></span></span> |
-> | Last Mention |  <span><span><a class="internal-link" href="Session Notes/04 Ignatius Beckons/Session 39.md" data-href="Session Notes/04 Ignatius Beckons/Session 39.md" aria-label="Session Notes/04 Ignatius Beckons/Session 39.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Session 39</a></span></span> |
+> | First Mention  |  <span><span><a class="internal-link" href="Session Notes/09 Dangerous Deities/Session 67.md" data-href="Session Notes/09 Dangerous Deities/Session 67.md" aria-label="Session Notes/09 Dangerous Deities/Session 67.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Session 67</a></span></span> |
+> | Last Mention |  <span><span><a class="internal-link" href="Session Notes/09 Dangerous Deities/Session 71.md" data-href="Session Notes/09 Dangerous Deities/Session 71.md" aria-label="Session Notes/09 Dangerous Deities/Session 71.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Session 71</a></span></span> |
 
 ### Overview
 She is [[The Party/Wurinn Fuuldrusch\|Wurinn Fuuldrusch]]'s lover from [[Groups & Factions/The Emerald Fort\|The Emerald Fort]]. When they first met, Drache was a part of [[Groups & Factions/The Tulan Fort\|The Tulan Fort]] and would sneak out, abandoning post sometimes, to go see her. 

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/other-information/races/dragonborn/","updated":"2025-08-11T11:53:32.252+01:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/other-information/races/dragonborn/","updated":"2026-12-11T20:18:58.375+00:00","dg-note-properties":{"aliases":["dragonborne"]}}
 ---
 
 
