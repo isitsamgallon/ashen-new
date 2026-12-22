@@ -21,9 +21,9 @@
 >  | [[Locations/OFC/Twopines Estate\|Twopines Estate]]           | Discovered       |
 >  | [[Locations/OFC/The Inchling Kingdom\|The Inchling Kingdom]] | Discovered       |
 >  | [[Locations/OFC/Silkhorn\|Silkhorn]]                         | Discovered       |
->  | [[Locations/OFC/Foxtail Orchards\|Foxtail Orchards]]         | Discovered       |
->  | [[Locations/OFC/Firebranch Range\|Firebranch Range]]         | Discovered       |
 >  | [[Locations/OFC/Blackwall/Blackwall\|Blackwall]]             | Discovered       |
+>  | [[Locations/OFC/Firebranch Range\|Firebranch Range]]         | Discovered       |
+>  | [[Locations/OFC/Foxtail Orchards\|Foxtail Orchards]]         | Discovered       |
 >  | [[Locations/OFC/Balance Ranch\|Balance Ranch]]               | Discovered       |
 >  
 { .block-language-dataview}
@@ -73,8 +73,8 @@ During one of the illusions in [[Gods & Heralds/Chronovorus/The Black Woods\|The
 | ----------------------------------------------------------------------------------------------------------------------------------------- | ---------------- | ------- |
 | [[The Party/Other Party Members/Steve Ulan\|Steve Ulan]]                                                                               | Steelwick        | Alive   |
 | [[Named Characters & Beasts/Sage Billington\|Sage Billington]]                                                                         | Inchling Village | Alive   |
-| [[Named Characters & Beasts/Parsley Billington\|Parsley Billington]]                                                                   | Inchling Village | Alive   |
 | [[Named Characters & Beasts/Oregano Billington †\|Oregano Billington †]]                                                               | Inchling Village | Dead    |
+| [[Named Characters & Beasts/Parsley Billington\|Parsley Billington]]                                                                   | Inchling Village | Alive   |
 | [[Named Characters & Beasts/Mr Placebo\|Mr Placebo]]                                                                                   | Blackwall        | Alive   |
 | [[Named Characters & Beasts/Jane\|Jane]]                                                                                               | Blackwall        | Dead    |
 | [[Named Characters & Beasts/Historically Significant  Characters/The Sundering Characters/Caden SteelBreaker †\|Caden SteelBreaker †]] | Blackwall        | Dead    |

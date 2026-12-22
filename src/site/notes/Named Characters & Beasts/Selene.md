@@ -25,7 +25,7 @@
 > | Type | Stat |
 > | :----: | --- |
 > | First Mention  |  [[Session Notes/04 Ignatius Beckons/Session 38\|Session 38]] |
-> | Last Mention |  <span><span><a class="internal-link" href="Session Notes/09 Dangerous Deities/Session 72.md" data-href="Session Notes/09 Dangerous Deities/Session 72.md" aria-label="Session Notes/09 Dangerous Deities/Session 72.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Session 72</a></span></span> |
+> | Last Mention |  <span><span><a class="internal-link" href="Session Notes/09 Dangerous Deities/Session 71.md" data-href="Session Notes/09 Dangerous Deities/Session 71.md" aria-label="Session Notes/09 Dangerous Deities/Session 71.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Session 71</a></span></span> |
 
 
 

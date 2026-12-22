@@ -21,10 +21,10 @@
 >  | [[Locations/Ehobel/Vulwin Slave Company\|Vulwin Slave Company]]         | Undiscovered     |
 >  | [[Locations/Ehobel/Saleh Tower\|Saleh Tower]]                           | Discovered       |
 >  | [[Locations/Ehobel/Renabel\|Renabel]]                                   | Undiscovered     |
->  | [[Locations/Ehobel/Nas Anor\|Nas Anor]]                                 | Discovered       |
 >  | [[Locations/Ehobel/Jassin Slave Company\|Jassin Slave Company]]         | Undiscovered     |
->  | [[Locations/Ehobel/Ishnmel/Wooden Hearth Inn\|Wooden Hearth Inn]]       | Discovered       |
+>  | [[Locations/Ehobel/Nas Anor\|Nas Anor]]                                 | Discovered       |
 >  | [[Locations/Ehobel/Ishnmel/The Tower of Ishnmel\|The Tower of Ishnmel]] | Discovered       |
+>  | [[Locations/Ehobel/Ishnmel/Wooden Hearth Inn\|Wooden Hearth Inn]]       | Discovered       |
 >  | [[Locations/Ehobel/Ishnmel/Ishnmel\|Ishnmel]]                           | Discovered       |
 >  | [[Locations/Ehobel/Irs Thalor\|Irs Thalor]]                             | Undiscovered     |
 >  | [[Locations/Ehobel/Horith Tower\|Horith Tower]]                         | Undiscovered     |
