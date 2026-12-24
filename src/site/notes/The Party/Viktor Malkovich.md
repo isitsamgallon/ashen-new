@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/the-party/viktor-malkovich/","tags":["NPC"],"updated":"2026-09-29T19:32:51.684+01:00","dg-note-properties":{"tags":["NPC"],"Nation":"The Deadlands","town":"Unknown/Unclear","icon":"npc","Status":"Alive","age":"Adult","race":"dhampir","gender":"Male","faction":["The Party"],"aliases":["Dr Viktor Malkovich","Viktor","Victor Lucius Malkovich"],"type":"In The Party","class":"Cleric","role":"Party Member","Cover":"![[Admin/Attachments/ViktorConcept.png|300]]"}}
+{"dg-publish":true,"permalink":"/the-party/viktor-malkovich/","tags":["NPC"],"updated":"2026-12-24T13:52:49.107+00:00","dg-note-properties":{"tags":["NPC"],"Nation":"The Deadlands","town":"Unknown/Unclear","icon":"npc","Status":"Alive","age":"Adult","race":"dhampir","gender":"Male","faction":["The Party"],"aliases":["Dr Viktor Malkovich","Viktor","Victor Lucius Malkovich"],"type":"In The Party","class":"Cleric","role":"Party Member","Cover":"![[Admin/Attachments/ViktorConcept.png|300]]"}}
 ---
 
 
@@ -17,7 +17,7 @@
 >  Age | 144 |
 >  Alignment | Lawful Good|
 >  Pronouns | He/Him |
->  Family | [[Named Characters & Beasts/Shoni Anofora\|Shoni Anofora]] (Ex-wife) |
+>  Family | [[Named Characters & Beasts/Shoni Anofora\|Shoni Anofora]] (Ex-wife), Orion (Son) |
 >  Player | [[The Party/Other Party Members/Meta/Tom Brothers\|Tom Brothers]] |
 >  ##### Stats
 > Skill | Score | Mod | Prof |
@@ -37,6 +37,7 @@
 >
 >##### Unique Items 
 > - [[Other Information/Unique Items/Viktor's Cloak\|Viktor's Cloak]]
+>- [[Other Information/Unique Items/Vial of Dragon's Blood\|Vial of Dragon's Blood]]
 >
 { .block-language-dataview}
 

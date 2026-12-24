@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/locations/the-deadlands/le-deuxieme-fils/","updated":"2026-12-24T11:54:21.652+00:00","dg-note-properties":{"tags":null,"Nation":"The Deadlands","city type":"Unknown/Unclear","icon":"place","discovery":"Discovered","TS":"Destroyed"}}
+{"dg-publish":true,"permalink":"/locations/the-deadlands/le-deuxieme-fils/","tags":["Tower"],"updated":"2026-12-24T13:14:59.519+00:00","dg-note-properties":{"tags":["Tower"],"Nation":"The Deadlands","city type":"Unknown/Unclear","icon":"place","discovery":"Discovered","TS":"Destroyed"}}
 ---
 
 ### Description
@@ -33,6 +33,6 @@ Was a cafeteria with a small kitchen attached to it. Notably, the kitchen had a 
 ### History & Mentions
 | §                                                                | Interactions                                                                                                                                                                                                                                                                                                                                                                      |
 | ---------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [[Session Notes/09 Dangerous Deities/Session 71\|Session 71]] | They all set off, with [[The Party/Halfbie\|Halfbie]] even more energetic than usual, as they unleashed a barrage of questions on [[Named Characters & Beasts/Selene\|Selene]], who somewhat patiently answered them all. Along the way, [[Other Information/Display Tags/The Party\|the party]] came across what seemed to be a broken-down temple that the map called [[Locations/The Deadlands/Le Deuxieme Fils\|Le Deuxieme Fils]]. [[The Party/Halfbie\|Halfbie]] pointed at the dilapidated temple and asked if they could have a look. |
+| [[Session Notes/09 Dangerous Deities/Session 71\|Session 71]] | They all set off, with [[The Party/Halfbie\|Halfbie]] even more energetic than usual, as they unleashed a barrage of questions on [[Named Characters & Beasts/Important Characters/Selene\|Selene]], who somewhat patiently answered them all. Along the way, [[Other Information/Display Tags/The Party\|the party]] came across what seemed to be a broken-down temple that the map called [[Locations/The Deadlands/Le Deuxieme Fils\|Le Deuxieme Fils]]. [[The Party/Halfbie\|Halfbie]] pointed at the dilapidated temple and asked if they could have a look. |
 
 { .block-language-dataview}

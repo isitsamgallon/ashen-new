@@ -1,11 +1,12 @@
 ---
-{"dg-publish":true,"permalink":"/session-notes/09-dangerous-deities/session-72/","updated":"2026-12-23T22:23:33.972+00:00","dg-note-properties":{"Summary":"The session is still being written by Rowan.","Part":"9th Saga - Dangerous Deities","type":"session","sessionNum":72,"icon":"session","attendance":["[[The Party/Other Party Members/Meta/Sam Gallon]]","[[The Party/Other Party Members/Meta/Rowan Hales]]","[[The Party/Other Party Members/Meta/Tom Brothers]]","[[The Party/Other Party Members/Meta/Caleb Hamlet]]"]}}
+{"dg-publish":true,"permalink":"/session-notes/09-dangerous-deities/session-72/","updated":"2026-12-24T14:54:01.983+00:00","dg-note-properties":{"Summary":"The session is still being written by Rowan.","Part":"9th Saga - Dangerous Deities","type":"session","sessionNum":72,"icon":"session","attendance":["[[The Party/Other Party Members/Meta/Sam Gallon]]","[[The Party/Other Party Members/Meta/Rowan Hales]]","[[The Party/Other Party Members/Meta/Tom Brothers]]","[[The Party/Other Party Members/Meta/Caleb Hamlet]]"],"writer":"[[The Party/Other Party Members/Meta/Rowan Hales]]"}}
 ---
 
 # Session Information
 **Session Date:** 8th Dec 2026 
 **Saga**: 9th Saga - Dangerous Deities
 **Attendance**: [[The Party/Other Party Members/Meta/Sam Gallon\|Sam Gallon]],[[The Party/Other Party Members/Meta/Rowan Hales\|Rowan Hales]],[[The Party/Other Party Members/Meta/Tom Brothers\|Tom Brothers]],[[The Party/Other Party Members/Meta/Caleb Hamlet\|Caleb Hamlet]]
+**Note Writer:** [[The Party/Other Party Members/Meta/Rowan Hales\|Rowan Hales]]
 
 # Session Summary 
 #INFORMATION_MISSING_OR_OUT-OF-DATE 

@@ -3,11 +3,13 @@
 ---
 
 ### Overview
-The Hometown of [[Named Characters & Beasts/Selene\|Selene]].
+The Hometown of [[Named Characters & Beasts/Important Characters/Selene\|Selene]].
 
 ### History & Mentions
-| §                                                                | Interactions                                                                                                                                        |
-| ---------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [[Session Notes/09 Dangerous Deities/Session 71\|Session 71]] | I don't really care for the coffee, but there's a good place in my hometown, [[Locations/The Deadlands/La Garde De Nuit\|La Garde De Nuit]]. You can thank me by getting me some fresh blood. |
+| §                                                                | Interactions                                                                                                                                                                                                                                                                                                                                                                        |
+| ---------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [[Session Notes/09 Dangerous Deities/Session 73\|Session 73]] | Outside, they caught their breath before [[The Party/Halfbie\|Halfbie]] motioned for them to continue their journey to [[Locations/The Deadlands/La Garde De Nuit\|Selene's Hometown]]; she nodded in agreement. When asked about her involvement with the lab, she only explained that she had used her powers to corrupt the spell so that no one would know, including her, to keep the research out of [[Named Characters & Beasts/Important Characters/Marcel\|Marcel]]'s hands. |
+| [[Session Notes/09 Dangerous Deities/Session 73\|Session 73]] | The next day, everyone got up and began travelling just as the sun crested the horizon. After 2 days of focused travel, they soon arrived at [[Locations/The Deadlands/La Garde De Nuit\|La Garde De Nuit]].                                                                                                                                                                                                                  |
+| [[Session Notes/09 Dangerous Deities/Session 71\|Session 71]] | I don't really care for the coffee, but there's a good place in my hometown, [[Locations/The Deadlands/La Garde De Nuit\|La Garde De Nuit]]. You can thank me by getting me some fresh blood.                                                                                                                                                                                                                                 |
 
 { .block-language-dataview}

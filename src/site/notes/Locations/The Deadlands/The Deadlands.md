@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/locations/the-deadlands/the-deadlands/","tags":["Tower","Discovered"],"updated":"2026-11-13T19:24:09.456+00:00","dg-note-properties":{"tags":["Tower","Discovered"],"Nation":"The Deadlands","city type":"Unknown/Unclear","icon":"place","TS":"Destroyed","TQ_show_tags":true,"discovery":"Discovered"}}
+{"dg-publish":true,"permalink":"/locations/the-deadlands/the-deadlands/","tags":["Discovered"],"updated":"2026-12-24T13:15:19.280+00:00","dg-note-properties":{"tags":["Discovered"],"Nation":"The Deadlands","city type":"Unknown/Unclear","icon":"place","TQ_show_tags":true,"discovery":"Discovered"}}
 ---
 
 > [!infobox]

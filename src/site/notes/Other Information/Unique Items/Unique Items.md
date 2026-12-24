@@ -3,6 +3,7 @@
 ---
 
 # Current Recorded Items
+- [[Other Information/Unique Items/Vial of Dragon's Blood\|Vial of Dragon's Blood]]
 - [[Other Information/Unique Items/Tomentum Vitreum\|Tomentum Vitreum]]
 - [[Other Information/Unique Items/Tome of Unfinished Stories\|Tome of Unfinished Stories]]
 - [[Other Information/Unique Items/Obsidian Obliterator\|Obsidian Obliterator]]

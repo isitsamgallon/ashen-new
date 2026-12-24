@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/locations/the-deadlands/celui-d-origine/","tags":["Discovered"],"updated":"2026-12-23T22:13:53.453+00:00","dg-note-properties":{"tags":["Discovered"],"Nation":"The Deadlands","city type":"Unknown/Unclear","icon":"place","discovery":"Discovered"}}
+{"dg-publish":true,"permalink":"/locations/the-deadlands/celui-d-origine/","tags":["Discovered","Tower"],"updated":"2026-12-24T13:15:10.209+00:00","dg-note-properties":{"tags":["Discovered","Tower"],"Nation":"The Deadlands","city type":"Unknown/Unclear","icon":"place","discovery":"Discovered","TS":"Destroyed"}}
 ---
 
 ### Description

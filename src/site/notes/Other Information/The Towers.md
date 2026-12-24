@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/other-information/the-towers/","updated":"2026-12-24T11:55:35.116+00:00","dg-note-properties":{"aliases":["The Pillars","The Tower","The Ancient Pillars","meteor","Towers"]}}
+{"dg-publish":true,"permalink":"/other-information/the-towers/","updated":"2026-12-24T13:15:45.768+00:00","dg-note-properties":{"aliases":["The Pillars","The Tower","The Ancient Pillars","meteor","Towers","Ancient Towers"]}}
 ---
 
  >[!infobox]
@@ -16,7 +16,6 @@
 >###### Known Towers
 > | Location                                                                                   | Tower Status   |
 >| ------------------------------------------------------------------------------------------ | -------------- |
->| [[Locations/The Deadlands/The Deadlands\|The Deadlands]]                                | Destroyed      |
 >| [[Locations/The Desert/Ember Peak\|Ember Peak]]                                         | Unknown        |
 >| [[Locations/The Dawn Empire/Steelwick/Iron Forge\|Iron Forge]]                          | Still Standing |
 >| [[Locations/The Dawn Empire/Dawnhaven/The Dawnhaven Crypts\|The Dawnhaven Crypts]]      | Unknown        |
@@ -28,8 +27,11 @@
 >| [[Locations/Strixhaven/Strixhaven\|Strixhaven]]                                         | Still Standing |
 >| [[Locations/The Dawn Empire/The All-Father Temple\|The All-Father Temple]]              | Destroyed      |
 >| [[Locations/Ehobel/Ishnmel/Ishnmel\|Ishnmel]]                                           | Destroyed      |
+>| [[Locations/The Deadlands/Le Deuxieme Fils\|Le Deuxieme Fils]]                          | Destroyed      |
+>| [[Locations/The Deadlands/Celui D'origine\|Celui D'origine]]                            | Destroyed      |
 >
 { .block-language-dataview}
+
 
 ### Overview
 Ancient devices that have the ability to hold back the [[Gods & Heralds/Gods & Heralds\|Gods]] from directly interacting with the material plane. 
