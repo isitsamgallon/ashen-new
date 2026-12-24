@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/other-information/unique-items/vial-of-dragon-s-blood/","updated":"2026-12-24T14:56:58.711+00:00","dg-note-properties":{"tags":null,"itemdesc":"A vial of golden dragon's blood. Can be used in alchemy or drunk immediately","slot":"Hand","item":"Wondrous Item","rarity":"Very Rare","require":"No Requirement","charges":"No charges","properties":["Potion"],"Recharge":"N/A","value":"Unknown","belong":"Viktor Malkovich","quantity":"2/3"}}
+{"dg-publish":true,"permalink":"/other-information/unique-items/vial-of-dragon-s-blood/","updated":"2026-12-24T14:58:06.431+00:00","dg-note-properties":{"tags":null,"itemdesc":"A vial of golden dragon's blood. Can be used in alchemy or drunk immediately","slot":"Hand","item":"Wondrous Item","rarity":"Very Rare","require":"No Requirement","charges":"No charges","properties":["Potion"],"Recharge":"N/A","value":"Unknown","belong":"Viktor Malkovich","quantity":"2/3"}}
 ---
 
 > [!infobox]
@@ -30,7 +30,7 @@
 
 
 ### Overview
-Aone of 3 vials of golden blood taken from [[Named Characters & Beasts/Auric Thalassar\|Auric Thalassar]]
+One of 3 vials of golden blood taken from [[Named Characters & Beasts/Auric Thalassar\|Auric Thalassar]] after [[Other Information/Display Tags/The Party\|the party]] defeated him. [[Named Characters & Beasts/Important Characters/Issac Bennett\|Issac Bennett]] later revealed that drinking the blood would give the drinker near infinite amounts of magic for no longer than 3 seconds. it would most likely destroy the body of the user however. 
  
 ### History & Mentions
 | §                                                                | Interactions                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |

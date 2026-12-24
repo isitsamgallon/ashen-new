@@ -295,11 +295,11 @@ This is a read-only version of the Ashen Campaign Vault, designed to make findin
 
 
 ### Recently Modified
+- [[Other Information/Unique Items/Vial of Dragon's Blood\|Vial of Dragon's Blood]]
 - [[Admin/Templates/New Session\|New Session]]
 - [[Session Notes/09 Dangerous Deities/Session 72\|Session 72]]
 - [[Session Notes/09 Dangerous Deities/Session 73\|Session 73]]
 - [[The Party/Viktor Malkovich\|Viktor Malkovich]]
-- [[Other Information/Unique Items/Vial of Dragon's Blood\|Vial of Dragon's Blood]]
 
 { .block-language-dataview}
 
