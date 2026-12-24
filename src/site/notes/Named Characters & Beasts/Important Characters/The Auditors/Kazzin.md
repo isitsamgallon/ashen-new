@@ -9,6 +9,7 @@ This is the black dragon that [[Named Characters & Beasts/Important Characters/T
 ### Appearances & Mentions
 | §                                                                | Interactions |
 | ---------------------------------------------------------------- | ------------ |
+| [[Session Notes/09 Dangerous Deities/Session 73\|Session 73]] | \-           |
 | [[Session Notes/09 Dangerous Deities/Session 72\|Session 72]] | \-           |
 | [[Session Notes/06 Urban Legends/Session 47\|Session 47]]     | \-           |
 | [[Session Notes/All Sessions\|All Sessions]]                  | \-           |

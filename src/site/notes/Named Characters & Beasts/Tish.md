@@ -24,7 +24,7 @@
 > ###### Appearances
 > | Type | Stat |
 > | :----: | --- |
-> | First Mention  |  <span><span><a class="internal-link" href="Session Notes/05  Freedom's Flame/Session 43.md" data-href="Session Notes/05  Freedom's Flame/Session 43.md" aria-label="Session Notes/05  Freedom's Flame/Session 43.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Session 43</a></span></span> |
+> | First Mention  |  <span><span><a class="internal-link" href="Session Notes/05  Freedom's Flame/Session 45.md" data-href="Session Notes/05  Freedom's Flame/Session 45.md" aria-label="Session Notes/05  Freedom's Flame/Session 45.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Session 45</a></span></span> |
 > | Last Mention |  <span><span><a class="internal-link" href="Session Notes/06 Urban Legends/Session 48.md" data-href="Session Notes/06 Urban Legends/Session 48.md" aria-label="Session Notes/06 Urban Legends/Session 48.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Session 48</a></span></span> |
 
 ### Overview

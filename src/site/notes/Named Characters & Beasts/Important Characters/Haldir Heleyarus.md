@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/named-characters-and-beasts/important-characters/haldir-heleyarus/","tags":["NPC","Important"],"updated":"2026-11-28T15:06:19.939+00:00","dg-note-properties":{"tags":["NPC","Important"],"type":["important"],"Nation":["Strixhaven"],"town":"Strixhaven Residential Area","Status":"Alive","age":"Adult","race":"Human","gender":"Male","icon":"vip","faction":"Strixhaven","aliases":["Haldir"],"role":"Headteacher at Stixhaven University","pronouns":"He/ Him"}}
+{"dg-publish":true,"permalink":"/named-characters-and-beasts/important-characters/haldir-heleyarus/","tags":["NPC","Important"],"updated":"2026-12-24T11:51:35.159+00:00","dg-note-properties":{"tags":["NPC","Important"],"type":["important"],"Nation":["Strixhaven"],"town":"Strixhaven Residential Area","Status":"Alive","age":"Adult","race":"Human","gender":"Male","icon":"vip","faction":"Strixhaven","aliases":["Haldir"],"role":"Headteacher at Stixhaven University","pronouns":"He/ Him"}}
 ---
 
 > [!infobox]
@@ -25,14 +25,14 @@
 > ##### Appearances
 > | Type | Stat |
 > | :----: | --- |
-> | First Mention  |  <span><span><a class="internal-link" href="Session Notes/08 Gutenous Guardians/Session 64.md" data-href="Session Notes/08 Gutenous Guardians/Session 64.md" aria-label="Session Notes/08 Gutenous Guardians/Session 64.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Session 64</a></span></span> |
-> | Last Mention |  <span><span><a class="internal-link" href="Session Notes/08 Gutenous Guardians/Session 65.md" data-href="Session Notes/08 Gutenous Guardians/Session 65.md" aria-label="Session Notes/08 Gutenous Guardians/Session 65.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Session 65</a></span></span> |
+> | First Mention  |  <span><span><a class="internal-link" href="Session Notes/06 Urban Legends/Session 51.md" data-href="Session Notes/06 Urban Legends/Session 51.md" aria-label="Session Notes/06 Urban Legends/Session 51.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Session 51</a></span></span> |
+> | Last Mention |  <span><span><a class="internal-link" href="Session Notes/07 Winter Warriors/Session 59.md" data-href="Session Notes/07 Winter Warriors/Session 59.md" aria-label="Session Notes/07 Winter Warriors/Session 59.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Session 59</a></span></span> |
  
 ### Overview
 Haldir Heleyarus  is a figure of profound magical ability and immense age, responsible for maintaining the global portal network and the magical protections of Strixhaven. 
 
 ### Description
-Haldir Heleyarus is an archmage of nearly god-like power, described as being second only to the dragons in terms of magical might. He is the headmaster of Strixhaven and is responsible for operating the complex magics that protect the tower housed there and maintain the global portal network that is vital for many factions. Without him, it is suggested that many places would collapse. However, his immense power comes at a cost; he has been dying for the last 5,000 years, and his body can no longer handle the strain of his own abilities.
+Haldir Heleyarus is an archmage of nearly god-like power, described as being second only to the dragons in terms of magical might. He is the headmaster of Strixhaven and is responsible for operating the complex magics that protect [[Other Information/The Towers\|the tower]] housed there and maintain the global portal network that is vital for many factions. Without him, it is suggested that many places would collapse. However, his immense power comes at a cost; he has been dying for the last 5,000 years, and his body can no longer handle the strain of his own abilities.
 
 #### Personality
 Haldir presents himself as a pragmatic and calculating individual, often speaking in a matter-of-fact tone. He views the world through a lens of necessity, believing that the greater good requires difficult, even ruthless, decisions. He is not portrayed as malevolent but rather as someone who has grown weary over millennia and is focused on his own survival to continue his vital work. He shows a degree of respect for intellectual equals, engaging in a petty rivalry with Chenris Tallfellow of magical chess, whom he refers to as "my boy." Despite his power, he prefers to use persuasion rather than force, asking for permission and offering choices, even as he manipulates situations to achieve his desired outcome.

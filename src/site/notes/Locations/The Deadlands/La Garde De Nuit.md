@@ -1,9 +1,9 @@
 ---
-{"dg-publish":true,"permalink":"/locations/the-deadlands/la-garde-de-nuit/","tags":["Undiscovered"],"updated":"2026-11-13T19:09:46.314+00:00","dg-note-properties":{"tags":["Undiscovered"],"Nation":"The Deadlands","city type":"Unknown/Unclear","icon":"place","discovery":"Undiscovered"}}
+{"dg-publish":true,"permalink":"/locations/the-deadlands/la-garde-de-nuit/","tags":["Undiscovered"],"updated":"2026-12-23T22:14:26.203+00:00","dg-note-properties":{"tags":["Undiscovered"],"Nation":"The Deadlands","city type":"Unknown/Unclear","icon":"place","discovery":"Undiscovered"}}
 ---
 
 ### Overview
-A place in [[Locations/The Deadlands/The Deadlands\|The Deadlands]].
+The Hometown of [[Named Characters & Beasts/Selene\|Selene]].
 
 ### History & Mentions
 | §                                                                | Interactions                                                                                                                                        |

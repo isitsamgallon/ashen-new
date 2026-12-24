@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/gods-and-heralds/seraphina/seraphina/","updated":"2026-10-23T15:34:10.441+01:00","dg-note-properties":{"race":"God","icon":"god","update ":null,"speciality":"Compassion, Healing, Protection, Mercy, and Fate","nickname":"The Compassionate One & Bringer of Health","heralds":"Healing Guardian & Divine Harpies","realm":"The Sanctum Of Mercy","cover":"![[Admin/Attachments/SeraphinaGlass.png]]"}}
+{"dg-publish":true,"permalink":"/gods-and-heralds/seraphina/seraphina/","updated":"2026-12-23T22:25:00.818+00:00","dg-note-properties":{"race":"God","icon":"god","update ":null,"speciality":"Compassion, Healing, Protection, Mercy, and Fate","nickname":"The Compassionate One & Bringer of Health","heralds":"Healing Guardian & Divine Harpies","realm":"The Sanctum Of Mercy","cover":"![[Admin/Attachments/SeraphinaGlass.png]]"}}
 ---
 
 > [!infobox]
@@ -12,7 +12,7 @@
 > | Type | Stat |
 > | :----: | --- |
 > | Race | God |
-> | Specialties | Compassion, Healing, Protection, Mercy, and Fate |
+> | Specialities | Compassion, Healing, Protection, Mercy, and Fate |
 > | Titles | **The Compassionate One, Bringer of Health** |
 > | Typcial Alignment | Evil |
 > | Pronouns | She/ Her |

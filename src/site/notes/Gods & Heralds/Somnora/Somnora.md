@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/gods-and-heralds/somnora/somnora/","updated":"2026-11-13T20:23:30.745+00:00","dg-note-properties":{"race":"God","icon":"god","update ":null,"speciality":"Dreams, Sleep, Secrets, Illusion, and the Unconscious","nickname":"The Keeper of Dreams & Archivist of Memories","heralds":"Angel Under The Well","realm":"The Slumbering Veil","cover":"![[Admin/Attachments/SommnoraGlass.png]]"}}
+{"dg-publish":true,"permalink":"/gods-and-heralds/somnora/somnora/","updated":"2026-12-23T22:24:48.882+00:00","dg-note-properties":{"race":"God","icon":"god","update ":null,"speciality":"Dreams, Sleep, Secrets, Illusion, and the Unconscious","nickname":"The Keeper of Dreams & Archivist of Memories","heralds":"Angel Under The Well","realm":"The Slumbering Veil","cover":"![[Admin/Attachments/SommnoraGlass.png]]","aka":"Ace of Spades"}}
 ---
 
 > [!infobox]
@@ -12,8 +12,9 @@
 > | Type | Stat |
 > | :----: | --- |
 > | Race | God |
-> | Specialties | Dreams, Sleep, Secrets, Illusion, and the Unconscious |
+> | Specialities | Dreams, Sleep, Secrets, Illusion, and the Unconscious |
 > | Titles | **The Keeper of Dreams and Memories** |
+> | Other Names | Ace of Spades |
 > | Typcial Alignment | Neutral |
 > | Pronouns | She/ Her  |
 > | Celestial Realm | [[Gods & Heralds/Somnora/The Slumbering Veil\|The Slumbering Veil]] |

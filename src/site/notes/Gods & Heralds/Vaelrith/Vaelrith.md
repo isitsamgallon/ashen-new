@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/gods-and-heralds/vaelrith/vaelrith/","updated":"2026-09-29T19:37:04.220+01:00","dg-note-properties":{"tags":null,"icon":"god","update ":null,"speciality":"Death, Silence, Endings, Memory, and the Afterlife","nickname":"God of Death, Silence and Endings","heralds":"Psychopomps","realm":"The Still Lands","cover":"![[Admin/Attachments/VaelrithWeb.png]]"}}
+{"dg-publish":true,"permalink":"/gods-and-heralds/vaelrith/vaelrith/","updated":"2026-12-23T22:26:01.366+00:00","dg-note-properties":{"tags":null,"icon":"god","update ":null,"speciality":"Death, Silence, Endings, Memory, and the Afterlife","nickname":"God of Death, Silence and Endings","heralds":"Psychopomps","realm":"The Still Lands","cover":"![[Admin/Attachments/VaelrithWeb.png]]"}}
 ---
 
 > [!infobox]
@@ -11,7 +11,7 @@
 > | Type | Stat |
 > | :----: | --- |
 > | Race | God |
-> | Specialties | Death, Silence, Endings, Memory, and the Afterlife |
+> | Specialities | Death, Silence, Endings, Memory, and the Afterlife |
 > | Titles | **God of Death, Silence and Endings** |
 > | Typical Alignment | Neutral |
 > | Pronouns | He/ Him |

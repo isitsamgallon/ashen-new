@@ -231,6 +231,7 @@ This is a read-only version of the Ashen Campaign Vault, designed to make findin
 ### Sessions
 | Session                                                           | Saga                          | Summary                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 | ----------------------------------------------------------------- | ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [[Session Notes/09 Dangerous Deities/Session 73\|Session 73]]  | 9th Saga - Dangerous Deities  | The session is still being written by Sam.                                                                                                                                                                                                                                                                                                                                                                                                               |
 | [[Session Notes/09 Dangerous Deities/Session 72\|Session 72]]  | 9th Saga - Dangerous Deities  | The session is still being written by Rowan.                                                                                                                                                                                                                                                                                                                                                                                                             |
 | [[Session Notes/09 Dangerous Deities/Session 71\|Session 71]]  | 9th Saga - Dangerous Deities  | Halfbie and Mordecai (in Drache's body) satisfied Marcel's demands to restore everyone to their proper bodies, and the party departed with Selene, a powerful vampire mutant, only to discover Marcel's contract might not be what it seems. Halfbie had a revelatory nightmare involving Somnora, and the party explored an ancient vampire temple where they found cursed gold and journals suggesting Marcel was once a patron of forbidden research. |
 | [[Session Notes/09 Dangerous Deities/Session 70\|Session 70]]  | 9th Saga - Dangerous Deities  | After signing Marcel's contract, the party discovered the vampire lord had drained his entire clan, and Viktor lost a leg after provoking him. A chaotic body-swap ensued when Halfbie found a shadow sword that allowed Marcel to possess them, forcing the party to fight to restore Halfbie's body before escaping.                                                                                                                                   |
@@ -240,7 +241,6 @@ This is a read-only version of the Ashen Campaign Vault, designed to make findin
 | [[Session Notes/08 Gutenous Guardians/Session 66\|Session 66]] | 8th Saga - Gutenous Guardians | The party barely defeated the Aspect of Ebis Daro in a brutal battle, only to face the devastating arrival of Ebis himself, who converted the fallen soldiers into Ash Spawn and forcibly transformed Viktor's cloak's psychopomp into a corrupted minion. Ebis spared Viktor as a messenger, leaving the party to grapple with the horrific aftermath and the impossible question of how to defeat him.                                                 |
 | [[Session Notes/08 Gutenous Guardians/Session 65\|Session 65]] | 8th Saga - Gutenous Guardians | The party grappled with the aftermath of Myst and the unnamed New Gods' death, with Halfbie struggling under Chenris's control while Mordecai and Halfbie spoke through song and puppet theater. As Viktor bargained with Chenris for information about Haldir's plans, Ebis Daro detected the scrying attempt and launched an assault on Blackwall with an Ash Spawn army and the terrifying aspect.                                                    |
 | [[Session Notes/08 Gutenous Guardians/Session 64\|Session 64]] | 8th Saga - Gutenous Guardians | Halfbie loses their memories and briefly abandons the party, eventually rediscovering the truth through a surreal psychic encounter, while Mordecai uncovers Denola’s killer within Greg’s Bakery. As chaos erupts with a destroyed tower and a dying New God, the party is forced into a brutal decision, sacrificing a child to save countless lives.                                                                                                  |
-| [[Session Notes/08 Gutenous Guardians/Session 63\|Session 63]] | 8th Saga - Gutenous Guardians | The party took Cas on a field trip to a prophetic bakery and a pub, where they joined the Merchants' Guild, before returning home to find Halfbie's room covered in more magical equations. A tense interrogation of Chenris under truth spells revealed little about his plans, then Halfbie woke up with total amnesia, and the party discovered Denola's dead body in the town square.                                                                |
 
 { .block-language-dataview}
 
@@ -274,20 +274,20 @@ This is a read-only version of the Ashen Campaign Vault, designed to make findin
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------- | ------------------------------------------------------------------------------------- | ------------- |
 | [[Books, Documents & Artefacts/The Unbroken Coin - A Tale of Two Brothers\|The Unbroken Coin - A Tale of Two Brothers]]                                   | High             | [[Locations/The Dawn Empire/Wyvern Cave\|Wyvern Cave]]                             | July 31, 2025 |
 | [[Books, Documents & Artefacts/The Sundering - A Historical Account\|The Sundering - A Historical Account]]                                               | High             | [[Locations/Ehobel/Ishnmel/Ishnmel\|Ishnmel]]                                      | July 31, 2025 |
-| [[Books, Documents & Artefacts/Ashen Gods\|Ashen Gods]]                                                                                                   | High             | [[Locations/The Dawn Empire/The All-Father Temple\|The All-Father Temple]]         | July 31, 2025 |
 | [[Books, Documents & Artefacts/Diary Entry Found In The Crypts of Dawnhaven\|Diary Entry Found In The Crypts of Dawnhaven]]                               | High             | [[Locations/The Dawn Empire/Dawnhaven/The Dawnhaven Crypts\|The Dawnhaven Crypts]] | July 31, 2025 |
+| [[Books, Documents & Artefacts/Ashen Gods\|Ashen Gods]]                                                                                                   | High             | [[Locations/The Dawn Empire/The All-Father Temple\|The All-Father Temple]]         | July 31, 2025 |
 | [[Books, Documents & Artefacts/A Chronicle of Akin Netch - The Man of Many Faces\|A Chronicle of Akin Netch - The Man of Many Faces]]                     | High             | [[Locations/The Dawn Empire/The All-Father Temple\|The All-Father Temple]]         | July 31, 2025 |
 | [[Books, Documents & Artefacts/Unnamed Book on the History of The Black Tower\|Unnamed Book on the History of The Black Tower]]                           | Low              | [[Locations/OFC/Blackwall/The Black Tower\|The Black Tower]]                       | July 31, 2025 |
+| [[Books, Documents & Artefacts/The Rebel Who Walked the Glade\|The Rebel Who Walked the Glade]]                                                           | Low              | Unknown                                                                               | July 31, 2025 |
 | [[Books, Documents & Artefacts/Unnamed Book on The Ashen Pantheon\|Unnamed Book on The Ashen Pantheon]]                                                   | Low              | [[Locations/OFC/Blackwall/The Black Tower\|The Black Tower]]                       | July 31, 2025 |
 | [[Books, Documents & Artefacts/The Tale of The Dreamer & The Wanderer\|The Tale of The Dreamer & The Wanderer]]                                           | Low              | Unknown                                                                               | July 31, 2025 |
-| [[Books, Documents & Artefacts/The Rebel Who Walked the Glade\|The Rebel Who Walked the Glade]]                                                           | Low              | Unknown                                                                               | July 31, 2025 |
 | [[Books, Documents & Artefacts/The Loneliest Dragon\|The Loneliest Dragon]]                                                                               | Low              | [[Locations/OFC/Organisation of Free Cities (OFC)\|OFC]]                           | July 31, 2025 |
 | [[Books, Documents & Artefacts/Poems from the Sand Dunes\|Poems from the Sand Dunes]]                                                                     | Low              | [[Locations/OFC/Whitespire/The Pyramid\|The Pyramid]]                              | July 31, 2025 |
 | [[Books, Documents & Artefacts/Mousebert & the Emperor's Folly\|Mousebert & the Emperor's Folly]]                                                         | Low              | [[Locations/Ehobel/Enelion/Enelion Town Inn\|Enelion Town Inn]]                    | July 31, 2025 |
-| [[Books, Documents & Artefacts/'Prince Of Fire' Flyer\|'Prince Of Fire' Flyer]]                                                                           | Low              | [[Locations/The Dawn Empire/Dustwood\|Dustwood]]                                   | July 31, 2025 |
 | [[Books, Documents & Artefacts/An Incomplete Guide to the Gods\|An Incomplete Guide to the Gods]]                                                         | Low              | [[Locations/OFC/Blackwall/The Black Tower\|The Black Tower]]                       | July 31, 2025 |
-| [[Books, Documents & Artefacts/The Sundering - As told by The Ashen Cult\|The Sundering - As told by The Ashen Cult]]                                     | Medium           | [[Locations/The Dawn Empire/Steelwick/Iron Forge\|Iron Forge]]                     | July 31, 2025 |
+| [[Books, Documents & Artefacts/'Prince Of Fire' Flyer\|'Prince Of Fire' Flyer]]                                                                           | Low              | [[Locations/The Dawn Empire/Dustwood\|Dustwood]]                                   | July 31, 2025 |
 | [[Books, Documents & Artefacts/The Pyromancer’s Legacy - The Chronicles of Kaelis Ignithar\|The Pyromancer’s Legacy - The Chronicles of Kaelis Ignithar]] | Medium           | [[Locations/The Dawn Empire/The All-Father Temple\|The All-Father Temple]]         | July 31, 2025 |
+| [[Books, Documents & Artefacts/The Sundering - As told by The Ashen Cult\|The Sundering - As told by The Ashen Cult]]                                     | Medium           | [[Locations/The Dawn Empire/Steelwick/Iron Forge\|Iron Forge]]                     | July 31, 2025 |
 | [[Books, Documents & Artefacts/The Chronicles of the Grayfall Empire - A Dwarven Legacy\|The Chronicles of the Grayfall Empire - A Dwarven Legacy]]       | Medium           | [[Locations/OFC/Blackwall/The Black Tower\|The Black Tower]]                       | July 31, 2025 |
 | [[Books, Documents & Artefacts/Divine Pillars & the World’s Mantle\|Divine Pillars & the World’s Mantle]]                                                 | Medium           | [[Locations/Strixhaven/Strixhaven\|Strixhaven]]                                    | July 31, 2025 |
 
@@ -295,20 +295,20 @@ This is a read-only version of the Ashen Campaign Vault, designed to make findin
 
 
 ### Recently Modified
-- [[Session Notes/09 Dangerous Deities/Session 72\|Session 72]]
-- [[Locations/The Deadlands/Celui D'origine\|Celui D'origine]]
-- [[Admin/Templates/New Session\|New Session]]
-- [[Other Information/Races/Dragonborn\|Dragonborn]]
-- [[README\|README]]
+- [[Other Information/The Towers\|The Towers]]
+- [[Locations/The Deadlands/Le Deuxieme Fils\|Le Deuxieme Fils]]
+- [[Named Characters & Beasts/Historically Significant  Characters/Agolin Winterbor\|Agolin Winterbor]]
+- [[Named Characters & Beasts/Keith Horrigan\|Keith Horrigan]]
+- [[Locations/Ehobel/Ishnmel/Ishnmel\|Ishnmel]]
 
 { .block-language-dataview}
 
 ### Recently Created
+- [[Session Notes/09 Dangerous Deities/Session 73\|Session 73]]
 - [[README\|README]]
 - [[Named Characters & Beasts/Important Characters/Issac Bennett\|Issac Bennett]]
 - [[Session Notes/09 Dangerous Deities/Session 72\|Session 72]]
 - [[Locations/The Merrihollows/Tiller's Rest\|Tiller's Rest]]
-- [[Locations/The Merrihollows/Wickshire\|Wickshire]]
 
 { .block-language-dataview}
 
@@ -318,12 +318,14 @@ This is a read-only version of the Ashen Campaign Vault, designed to make findin
 ### Tagged as Having Incomplete Or Out-of-Date Information
 | Note                                                                               | Date of Tagging    |
 | ---------------------------------------------------------------------------------- | ------------------ |
-| [[Session Notes/09 Dangerous Deities/Session 72\|Session 72]]                   | December 22, 2026  |
+| [[Session Notes/09 Dangerous Deities/Session 72\|Session 72]]                   | December 23, 2026  |
+| [[Session Notes/09 Dangerous Deities/Session 73\|Session 73]]                   | December 24, 2026  |
 | [[Session Notes/04 Ignatius Beckons/Session 35\|Session 35]]                    | November 13, 2026  |
 | [[Named Characters & Beasts/Important Characters/Marcel\|Marcel]]               | August 11, 2026    |
 | [[Named Characters & Beasts/Important Characters/Issac Bennett\|Issac Bennett]] | December 08, 2026  |
 | [[Named Characters & Beasts/Alfred Go Fish\|Alfred Go Fish]]                    | June 06, 2026      |
 | [[Locations/The Deadlands/Marcel's Crypt\|Marcel's Crypt]]                      | November 13, 2026  |
+| [[Locations/The Deadlands/Celui D'origine\|Celui D'origine]]                    | December 23, 2026  |
 | [[Locations/OFC/Blackwall/Blackwall\|Blackwall]]                                | November 13, 2026  |
 | [[Locations/OFC/Blackwall/Better Blackwall\|Better Blackwall]]                  | November 13, 2026  |
 | [[Groups & Factions/Marcel's Clan\|Marcel's Clan]]                              | September 10, 2026 |

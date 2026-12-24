@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/gods-and-heralds/aeloria/aeloria/","updated":"2026-10-23T15:31:15.792+01:00","dg-note-properties":{"race":"God","icon":"god","update ":null,"speciality":"Light, Knowledge, Hope, and Enlightenment","nickname":"The Previous Goddess of Light & Bringer of Knowledge","heralds":"The Golden Ones","realm":"The Golden Plane","cover":"![[Admin/Attachments/AeloriaGlass.png]]"}}
+{"dg-publish":true,"permalink":"/gods-and-heralds/aeloria/aeloria/","updated":"2026-12-23T22:25:21.215+00:00","dg-note-properties":{"race":"God","icon":"god","update ":null,"speciality":"Light, Knowledge, Hope, and Enlightenment","nickname":"The Previous Goddess of Light & Bringer of Knowledge","heralds":"The Golden Ones","realm":"The Golden Plane","cover":"![[Admin/Attachments/AeloriaGlass.png]]"}}
 ---
 
 
@@ -13,7 +13,7 @@
 > | Type | Stat |
 > | :----: | --- |
 > | Race | God |
-> | Speciality | Light, Knowledge, Hope, and Enlightenment |
+> | Specialities | Light, Knowledge, Hope, and Enlightenment |
 > | Titles | **The Goddess of Light, Bringer of Knowledge** |
 > | Typcial Alignment | Good |
 > | Pronouns | She/ Her|

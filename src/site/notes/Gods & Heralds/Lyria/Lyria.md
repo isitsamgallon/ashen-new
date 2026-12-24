@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/gods-and-heralds/lyria/lyria/","updated":"2026-10-23T15:35:07.014+01:00","dg-note-properties":{"tags":null,"Nation":null,"town":null,"race":"God","age":"God","gender":"Female","icon":"god","update ":null,"speciality":"Love, Passion, Desire, Seduction, Unity, and Betrayal","Nickname":"The Goddess of Love & Cupid's Master","heralds":"\tUnknown","realm":"The Blooming Heart","cover":"![[Admin/Attachments/LyraGlass.png]]"}}
+{"dg-publish":true,"permalink":"/gods-and-heralds/lyria/lyria/","updated":"2026-12-23T22:25:55.132+00:00","dg-note-properties":{"tags":null,"Nation":null,"town":null,"race":"God","age":"God","gender":"Female","icon":"god","update ":null,"speciality":"Love, Passion, Desire, Seduction, Unity, and Betrayal","Nickname":"The Goddess of Love & Cupid's Master","heralds":"\tUnknown","realm":"The Blooming Heart","cover":"![[Admin/Attachments/LyraGlass.png]]"}}
 ---
 
 > [!infobox]
@@ -12,7 +12,7 @@
 > | Type | Stat |
 > | :----: | --- |
 > | Race | God |
-> | Specialties | Love, Passion, Desire, Seduction, Unity, and Betrayal |
+> | Specialities | Love, Passion, Desire, Seduction, Unity, and Betrayal |
 > | Titles | **Goddess of Love, Passion, Desire, and Betrayal** |
 > | Typical Alignment | Neutral |
 > | Pronouns | She/ Her |

@@ -153,7 +153,7 @@ Below is a lost of all locations found within the campaign. The Majority of the 
 | [[Locations/The Deadlands/La Garde De Nuit\|La Garde De Nuit]]       | Unknown/Unclear | Undiscovered     |
 | [[Locations/The Deadlands/La Luxure d'Abysse\|La Luxure d'Abysse]]   | Unknown/Unclear | Undiscovered     |
 | [[Locations/The Deadlands/La Troisième Fille\|La Troisième Fille]]   | Unknown/Unclear | Undiscovered     |
-| [[Locations/The Deadlands/Le Deuxieme Fils\|Le Deuxieme Fils]]       | Unknown/Unclear | Undiscovered     |
+| [[Locations/The Deadlands/Le Deuxieme Fils\|Le Deuxieme Fils]]       | Unknown/Unclear | Discovered       |
 | [[Locations/The Deadlands/Le Vole Du Diable\|Le Vole Du Diable]]     | Unknown/Unclear | Undiscovered     |
 | [[Locations/The Deadlands/Marcel's Crypt\|Marcel's Crypt]]           | \-              | Undiscovered     |
 
@@ -215,7 +215,6 @@ Below is a lost of all locations found within the campaign. The Majority of the 
 - [[Locations/Morak Hold\|Morak Hold]]
 - [[Locations/Snowport\|Snowport]]
 - [[Locations/Terrathra (World Map)\|Terrathra (World Map)]]
-- [[Locations/The Towers\|The Towers]]
 
 { .block-language-dataview}
 
