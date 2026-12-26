@@ -1,10 +1,10 @@
 ---
-{"dg-publish":true,"permalink":"/named-characters-and-beasts/selene/","tags":["NPC"],"updated":"2026-11-11T21:19:48.376+00:00","dg-note-properties":{"tags":["NPC"],"Nation":"The Deadlands","town":"La Garde De Nuit","icon":"npc","Status":"Alive","age":"Unknown","race":"Vampire","gender":"Female","faction":null,"aliases":null,"role":"Vampire Nobel","pronouns":"She/Her"}}
+{"dg-publish":true,"permalink":"/named-characters-and-beasts/selene/","tags":["NPC"],"updated":"2026-12-26T12:51:00.171+00:00","dg-note-properties":{"tags":["NPC"],"Nation":"The Deadlands","town":"La Garde De Nuit","icon":"npc","Status":"Alive","age":"Unknown","race":"Vampire","gender":"Female","faction":null,"aliases":null,"role":"Vampire Nobel","pronouns":"She/Her"}}
 ---
 
 > [!infobox]
 > #  Selene
-> ![ImagePlaceholder.png](/img/user/Admin/Attachments/ImagePlaceholder.png)
+> ![Selene.png](/img/user/Admin/Attachments/Selene.png)
 > ###### General Information
 > | Type | Stat |
 > | :----: | --- |

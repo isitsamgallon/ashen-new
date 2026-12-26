@@ -295,11 +295,11 @@ This is a read-only version of the Ashen Campaign Vault, designed to make findin
 
 
 ### Recently Modified
+- [[Named Characters & Beasts/Selene\|Selene]]
 - [[Named Characters & Beasts/Issac Bennett\|Issac Bennett]]
 - [[Other Information/Races/Vampire\|Vampire]]
 - [[Session Notes/09 Dangerous Deities/Session 73\|Session 73]]
 - [[Session Notes/09 Dangerous Deities/Session 72\|Session 72]]
-- [[Admin/Templates/New Session\|New Session]]
 
 { .block-language-dataview}
 
