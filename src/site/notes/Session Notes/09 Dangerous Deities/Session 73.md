@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/session-notes/09-dangerous-deities/session-73/","updated":"2026-12-24T15:04:15.425+00:00","dg-note-properties":{"Summary":"The party explored Isaac's underground lab, learned about the memory-erasing magical field around it, and negotiated with the scientist, who threatened them with a gun before agreeing to deactivate the spell in exchange for a Vial of Dragon's Blood. After escaping the self-destructing facility with their memories intact, they travelled toward La Garde De Nuit, where Mordecai opened up to Viktor about Seifer and their feelings of inadequacy.","Part":"9th Saga - Dangerous Deities","type":"session","sessionNum":73,"icon":"session","attendance":["[[The Party/Other Party Members/Meta/Sam Gallon]]","[[The Party/Other Party Members/Meta/Rowan Hales]]","[[The Party/Other Party Members/Meta/Tom Brothers]]","[[The Party/Other Party Members/Meta/Caleb Hamlet]]","[[The Party/Other Party Members/Meta/Jae Knight]]"],"writer":"[[The Party/Other Party Members/Meta/Sam Gallon]]"}}
+{"dg-publish":true,"permalink":"/session-notes/09-dangerous-deities/session-73/","updated":"2026-12-26T11:38:01.362+00:00","dg-note-properties":{"Summary":"The party explored Isaac's underground lab, learned about the memory-erasing magical field around it, and negotiated with the scientist, who threatened them with a gun before agreeing to deactivate the spell in exchange for a Vial of Dragon's Blood. After escaping the self-destructing facility with their memories intact, they travelled toward La Garde De Nuit, where Mordecai opened up to Viktor about Seifer and their feelings of inadequacy.","Part":"9th Saga - Dangerous Deities","type":"session","sessionNum":73,"icon":"session","attendance":["[[The Party/Other Party Members/Meta/Sam Gallon]]","[[The Party/Other Party Members/Meta/Rowan Hales]]","[[The Party/Other Party Members/Meta/Tom Brothers]]","[[The Party/Other Party Members/Meta/Caleb Hamlet]]","[[The Party/Other Party Members/Meta/Jae Knight]]"],"writer":"[[The Party/Other Party Members/Meta/Sam Gallon]]"}}
 ---
 
 # Session Information
@@ -16,7 +16,7 @@ The negotiation turned tense when Isaac pulled a gun on Viktor to demand the via
 # Full Session Notes
 (x::While [[The Party/Wurinn Fuuldrusch\|Drache]] started cooking for everyone, [[The Party/Halfbie\|Halfbie]] became very interested in how the electric cooker worked. They even went as far as casting [[Admin/Spells/Identify\|Identify]] on the machine, only to find out that the machine was not magical in nature, causing them to mutter, "What heretical bullshit is this?!")
 
-(x::While this was happening, [[The Party/Mordecai Reverence\|Mordecai]], spotting that Issac was smoking, sauntered up to ask what they were doing. Issac explained that this was like a futuristic version of a pipe or cigar called a cigarette. [[The Party/Mordecai Reverence\|Mordecai]] asks if they can try one, and Issac begrudgingly nods and pulls a carton out of his lab coat. And uses a lighter to light it for the [[Other Information/Races/Tiefling\|tiefling]].)
+(x::While this was happening, [[The Party/Mordecai Reverence\|Mordecai]], spotting that [[Named Characters & Beasts/Issac Bennett\|Issac]] was smoking, sauntered up to ask what they were doing. [[Named Characters & Beasts/Issac Bennett\|Issac]] explained that this was like a futuristic version of a pipe or cigar called a cigarette. [[The Party/Mordecai Reverence\|Mordecai]] asks if they can try one, and [[Named Characters & Beasts/Issac Bennett\|Issac]] begrudgingly nods and pulls a carton out of his lab coat. And uses a lighter to light it for the [[Other Information/Races/Tiefling\|tiefling]].)
 
 (x::[[The Party/Mordecai Reverence\|Mordecai]], stunned at the device, blinks absently for a moment before taking the cigarette and inhaling the smoke, visibly relaxing as they do so. "Is that some kind of small flint and steel?" they asked, pointing at the plastic lighter in his hand.)
 
@@ -26,13 +26,13 @@ The negotiation turned tense when Isaac pulled a gun on Viktor to demand the via
 
 (x::Taking the lighter, they began fiddling and flicking it. They had assumed it was glass, but to their surprise, it was made of a material Isaac called plastic, which was much lighter and more durable than glass.)
 
-(x::Having given up on trying to understand the cooker, [[The Party/Halfbie\|Halfbie]] approached Issac and [[The Party/Mordecai Reverence\|Mordecai]] and asked if it was Isaac's lab above them. Issac confirmed it was his. Continuing, [[The Party/Halfbie\|Halfbie]] asked if the lab would help him figure out how to cure the [[Gods & Heralds/Vaelrith/Vaelrith\|Vaelrith]] side of the [[Other Information/Races/Vampire\|vampire]] curse.)
+(x::Having given up on trying to understand the cooker, [[The Party/Halfbie\|Halfbie]] approached [[Named Characters & Beasts/Issac Bennett\|Issac]] and [[The Party/Mordecai Reverence\|Mordecai]] and asked if it was Isaac's lab above them. [[Named Characters & Beasts/Issac Bennett\|Issac]] confirmed it was his. Continuing, [[The Party/Halfbie\|Halfbie]] asked if the lab would help him figure out how to cure the [[Gods & Heralds/Vaelrith/Vaelrith\|Vaelrith]] side of the [[Other Information/Races/Vampire\|vampire]] curse.)
 
 (x::"Oh no," said Isaac, shaking his head. "I figured that out all by myself")
 
 (x::"Then what were you studying up there?")
 
-(x::"The ability to swap," answered Issac. "[[Named Characters & Beasts/Important Characters/Marcel\|He]] wanted the advantages of being [[Other Information/Races/Human\|human]] so he could go out in the sun, do whatever. He also wanted to be like me, but better. So we were reverse engineering how to do that. We were looking at this thing called DNA... um, magic fluid inside for people for your sensibility. But um he wasn't too happy about it, so um uh I tried a few operations and put myself to sleep... we got to close.")
+(x::"The ability to swap," answered [[Named Characters & Beasts/Issac Bennett\|Issac]]. "[[Named Characters & Beasts/Important Characters/Marcel\|He]] wanted the advantages of being [[Other Information/Races/Human\|human]] so he could go out in the sun, do whatever. He also wanted to be like me, but better. So we were reverse engineering how to do that. We were looking at this thing called DNA... um, magic fluid inside for people for your sensibility. But um he wasn't too happy about it, so um uh I tried a few operations and put myself to sleep... we got to close.")
 
 (x::"Too close to what?" asked [[The Party/Halfbie\|Halfbie]].)
 
@@ -50,27 +50,27 @@ The negotiation turned tense when Isaac pulled a gun on Viktor to demand the via
 
 (x::"He was kind of a dick." [[The Party/Mordecai Reverence\|Mordecai]] added.)
 
-(x::"Yeah. By the way, not that you remember, but don't let him know I'm alive." said Issac.)
+(x::"Yeah. By the way, not that you remember, but don't let him know I'm alive." said [[Named Characters & Beasts/Issac Bennett\|Issac]].)
 
 (x::"Okay, we weren't really planning to go see him again." said [[The Party/Halfbie\|Halfbie]].)
 
 (x::"Okay, you keep saying that we're gonna forget all of this." asked [[The Party/Mordecai Reverence\|Mordecai]].)
 
-(x::Issac said that everyone, despite [[Other Information/Display Tags/The Party\|the party]] claiming they all had good memories. Isaac motioned around him like a professor and explained that a magical field surrounded them, causing people to forget any new memories from inside the bubble. It was originally made by [[Named Characters & Beasts/Important Characters/Marcel\|Marcel]] to keep their research a secret; however, apparently [[Named Characters & Beasts/Selene\|Selene]] had come around later to tweak it after the fact.)
+(x::[[Named Characters & Beasts/Issac Bennett\|Issac]] said that everyone, despite [[Other Information/Display Tags/The Party\|the party]] claiming they all had good memories. Isaac motioned around him like a professor and explained that a magical field surrounded them, causing people to forget any new memories from inside the bubble. It was originally made by [[Named Characters & Beasts/Important Characters/Marcel\|Marcel]] to keep their research a secret; however, apparently [[Named Characters & Beasts/Selene\|Selene]] had come around later to tweak it after the fact.)
 
-(x::When [[Named Characters & Beasts/Selene\|Selene]] was mentioned, [[The Party/Halfbie\|Halfbie]] pointed upward and said that [[Named Characters & Beasts/Selene\|Selene]] was waiting for them in the church above ground and that he could say hi to her. Issac declined. [[The Party/Mordecai Reverence\|Mordecai]] and [[The Party/Halfbie\|Halfbie]] then connected the dots, understanding why [[Named Characters & Beasts/Selene\|Selene]] suddenly became unwilling to explore the rest of the old church building as she entered; all her memories about the place returned to her.)
+(x::When [[Named Characters & Beasts/Selene\|Selene]] was mentioned, [[The Party/Halfbie\|Halfbie]] pointed upward and said that [[Named Characters & Beasts/Selene\|Selene]] was waiting for them in the church above ground and that he could say hi to her. [[Named Characters & Beasts/Issac Bennett\|Issac]] declined. [[The Party/Mordecai Reverence\|Mordecai]] and [[The Party/Halfbie\|Halfbie]] then connected the dots, understanding why [[Named Characters & Beasts/Selene\|Selene]] suddenly became unwilling to explore the rest of the old church building as she entered; all her memories about the place returned to her.)
 
 (x::"If you wrote something down and then brought it outside of the field, would that all scramble?" asked [[The Party/Mordecai Reverence\|Mordecai]].)
 
 (x::"No, you'd be able to read it, but you wouldn't make any sense of it. It would be just a bunch of insane bullshit written on paper in your pocket. It'd be like a fictional book.")
 
-(x::After some future discussion, [[The Party/Halfbie\|Halfbie]] asked what would happen if they could remember the information after leaving. Issac doubted this was possible, saying it had never happened before. [[The Party/Halfbie\|Halfbie]] countered that the barrier had never let a [[Gods & Heralds/Herald\|herald]] of the God of knowledge enter the magical dome before.)
+(x::After some future discussion, [[The Party/Halfbie\|Halfbie]] asked what would happen if they could remember the information after leaving. [[Named Characters & Beasts/Issac Bennett\|Issac]] doubted this was possible, saying it had never happened before. [[The Party/Halfbie\|Halfbie]] countered that the barrier had never let a [[Gods & Heralds/Herald\|herald]] of the God of knowledge enter the magical dome before.)
 
-(x::"I also don't much care for what the gods think, but you do you." replied Issac to cheers of agreement from [[The Party/Mordecai Reverence\|Mordecai]] and [[The Party/Viktor Malkovich\|Viktor]].)
+(x::"I also don't much care for what the gods think, but you do you." replied [[Named Characters & Beasts/Issac Bennett\|Issac]] to cheers of agreement from [[The Party/Mordecai Reverence\|Mordecai]] and [[The Party/Viktor Malkovich\|Viktor]].)
 
 (x::"I'm not sure if it'll work, but I thought I could pray all the information to [[Gods & Heralds/Chenris/Chenris\|Chenris]] like praying to the sky, and then when we leave, we could send all of that information back to me. It would be like the information had been stored in the clouds")
 
-(x::Issac laughed a little at the final comment that had been made before asking how [[The Party/Halfbie\|Halfbie]] would remember to ask the God to return this information to him. [[The Party/Halfbie\|Halfbie]] stated that they would write a note to themselves about it. Issac doubted the plan would work but made no effort to help. He explained that [[Other Information/Display Tags/The Party\|the party]] could do as they wished; he planned to get back in his pod and sleep again so he could see his family again.)
+(x::[[Named Characters & Beasts/Issac Bennett\|Issac]] laughed a little at the final comment that had been made before asking how [[The Party/Halfbie\|Halfbie]] would remember to ask the God to return this information to him. [[The Party/Halfbie\|Halfbie]] stated that they would write a note to themselves about it. [[Named Characters & Beasts/Issac Bennett\|Issac]] doubted the plan would work but made no effort to help. He explained that [[Other Information/Display Tags/The Party\|the party]] could do as they wished; he planned to get back in his pod and sleep again so he could see his family again.)
 
 (x::While the others talked, [[The Party/Viktor Malkovich\|Viktor]] sat trying his best to track down the source of the spell. He figured if they found it, they could somehow stop it from working. However, as he analysed the magical fields around them, he picked up on a very familiar magical signature: The [[Other Information/The Towers\|Towers]]. Judging from how powerful the [[Other Information/The Towers\|towers]]' influence felt, it was pretty close to them, most likely in one of the other nearby buildings.)
 
@@ -82,13 +82,13 @@ The negotiation turned tense when Isaac pulled a gun on Viktor to demand the via
 
 (x::This led [[The Party/Mordecai Reverence\|Mordecai]] to wonder what would happen to a godly domain if someone managed actually to kill a god. Thinking back, [[The Party/Viktor Malkovich\|Viktor]] remembered reading that the gods and their domains are the same, so if a god died, their domain would too. That is why [[Gods & Heralds/Vaelrith/Vaelrith\|Vaelrith]]'s domain didn't disappear upon his 'death'.)
 
-(x::At that moment, [[The Party/Halfbie\|Halfbie]] reentered the room and explained that they had found [[Other Information/The Towers\|the tower]] but couldn't get back in. Issac asked why they didn't just ask him, since he could open the doors for them, to which [[The Party/Halfbie\|Halfbie]] explained that it was because they were at the door and everyone else was in the kitchen, "and besides, I'll never miss the chance to investigate something new, like with those coloured strings")
+(x::At that moment, [[The Party/Halfbie\|Halfbie]] reentered the room and explained that they had found [[Other Information/The Towers\|the tower]] but couldn't get back in. [[Named Characters & Beasts/Issac Bennett\|Issac]] asked why they didn't just ask him, since he could open the doors for them, to which [[The Party/Halfbie\|Halfbie]] explained that it was because they were at the door and everyone else was in the kitchen, "and besides, I'll never miss the chance to investigate something new, like with those coloured strings")
 
-(x::Issac stopped in his tracks and asked in a very serious tone, "What do you mean by coloured strings?")
+(x::[[Named Characters & Beasts/Issac Bennett\|Issac]] stopped in his tracks and asked in a very serious tone, "What do you mean by coloured strings?")
 
 (x::"I found, like, a black box near the door, and I figured it might have something to do with it, so I removed all the colored strings to learn how it worked.")
 
-(x::"I really hate the past..." muttered Issac.)
+(x::"I really hate the past..." muttered [[Named Characters & Beasts/Issac Bennett\|Issac]].)
 
 (x::"It was weird; it wasn't magical, and since I didn't understand it, my first instinct is to disassemble and try to reverse engineer it")
 
@@ -100,7 +100,7 @@ The negotiation turned tense when Isaac pulled a gun on Viktor to demand the via
 
 (x::"Can you explain it? What kind of magic is it using?")
 
-(x::"Oh dear God." muttered Issac, massaging the bridge of his nose "I suppose I could open it.")
+(x::"Oh dear God." muttered [[Named Characters & Beasts/Issac Bennett\|Issac]], massaging the bridge of his nose "I suppose I could open it.")
 
 (x::"What do you think, Doctor? Do you want to get in that bad?" asked Halbie.)
 
@@ -108,11 +108,11 @@ The negotiation turned tense when Isaac pulled a gun on Viktor to demand the via
 
 (x::"Ah... I was talking to [[The Party/Viktor Malkovich\|Viktor]] over here," said [[The Party/Halfbie\|Halfbie]] awkwardly.)
 
-(x::"Oh, well, but I'm a better doctor, obviously. I've actually got a doctorate." said Issac, interrupting [[The Party/Viktor Malkovich\|Viktor]].)
+(x::"Oh, well, but I'm a better doctor, obviously. I've actually got a doctorate." said [[Named Characters & Beasts/Issac Bennett\|Issac]], interrupting [[The Party/Viktor Malkovich\|Viktor]].)
 
 (x::"[[The Party/Viktor Malkovich\|Viktor]] and [[The Party/Dead/Chenris Tallfellow ‡\|Chenris]] have doctorates though!")
 
-(x::"Yeah.... from a fake [[Other Information/Classes/wizard\|wizard]] school," rebutted Issac.)
+(x::"Yeah.... from a fake [[Other Information/Classes/wizard\|wizard]] school," rebutted [[Named Characters & Beasts/Issac Bennett\|Issac]].)
 
 (x::"It's a very real place!" said [[The Party/Halfbie\|Halfbie]].)
 
@@ -124,13 +124,13 @@ The negotiation turned tense when Isaac pulled a gun on Viktor to demand the via
 
 (x::"So there is no need for slander, Isaac." said [[The Party/Viktor Malkovich\|Viktor]].)
 
-(x::"Sorry, sorry, I just had a moron break half of my machinery, so it pushed me a bit over the edge." said Issac, glaring at [[The Party/Halfbie\|Halfbie]].)
+(x::"Sorry, sorry, I just had a moron break half of my machinery, so it pushed me a bit over the edge." said [[Named Characters & Beasts/Issac Bennett\|Issac]], glaring at [[The Party/Halfbie\|Halfbie]].)
 
 (x::"I now suddenly feel slightly less bad about the weird little cylinder that I broke." said [[The Party/Mordecai Reverence\|Mordecai]].)
 
 (x::"You know what? It's fine. Um, one of you has a sword, right?" They all nodded to Isaac'sIsaac's question. "Do any of you mind if I destroy the sword?")
 
-(x::[[The Party/Halfbie\|Halfbie]] pulls out [[Named Characters & Beasts/Important Characters/Marcel\|Marcel]]'s sword. And asked if that would work. Isaac nodded and grabbed it; [[Mordecai Re,verence\|Mordecai]] stepped in and said the sword was cursed and it might not be the best to use. Issac told [[The Party/Halfbie\|Halfbie]] ot put the sword on the table and that they could deal with it later. He then grabbed a kitchen knife and asked [[The Party/Mordecai Reverence\|Mordecai]] to use their flames to heat the knife. He then melted the steel into metal strips. Once he was finished, he walked [[Other Information/Display Tags/The Party\|the party]] over to the broken wall box and used the metal strips to fix it.)
+(x::[[The Party/Halfbie\|Halfbie]] pulls out [[Named Characters & Beasts/Important Characters/Marcel\|Marcel]]'s sword. And asked if that would work. Isaac nodded and grabbed it; [[Mordecai Re,verence\|Mordecai]] stepped in and said the sword was cursed and it might not be the best to use. [[Named Characters & Beasts/Issac Bennett\|Issac]] told [[The Party/Halfbie\|Halfbie]] ot put the sword on the table and that they could deal with it later. He then grabbed a kitchen knife and asked [[The Party/Mordecai Reverence\|Mordecai]] to use their flames to heat the knife. He then melted the steel into metal strips. Once he was finished, he walked [[Other Information/Display Tags/The Party\|the party]] over to the broken wall box and used the metal strips to fix it.)
 
 (x::The door soon opened up. to reveal a large floating crystal in the middle of the room. This was one of [[Other Information/The Towers\|the ancient pillars]]. [[The Party/Halfbie\|Halfbie]] decided to go in and investigate it further. They hadn't had a chance to personally analyse a tower, as all of them had been destroyed or were locked away out of reach. They slowly approached [[Other Information/The Towers\|the tower]] with a chisel, causing [[The Party/Mordecai Reverence\|Mordecai]] to flash back to when [[The Party/Dead/Chenris Tallfellow ‡\|Chenris]] messed with the [[Locations/Ehobel/Ishnmel/Ishnmel\|Ishnmel]] tower. [[Named Characters & Beasts/Important Characters/Ebis Daro\|Ebis]] made them see their dead mother speaking to them [^3] and leading them to stop [[The Party/Halfbie\|Halfbie]] so they wouldn't have to relive the trauma.)
 
@@ -164,7 +164,7 @@ The negotiation turned tense when Isaac pulled a gun on Viktor to demand the via
 
 (x::[[The Party/Halfbie\|Halfbie]] then started eyeing [[The Party/Viktor Malkovich\|Viktor]]'s skin like it was the first time they had noticed the [[The Party/Viktor Malkovich\|Viktor]] was now a tower, and asked if they could get a sample from both so they could compare them. [[The Party/Viktor Malkovich\|Viktor]] agreed as they both started looking for appropriate spots to take samples from. [[The Party/Viktor Malkovich\|Viktor]] looked at the large main crystal while [[The Party/Halfbie\|Halfbie]] study [[The Party/Viktor Malkovich\|Viktor]]'s body.)
 
-(x::Once the crystal was harvested and [[Other Information/Display Tags/The Party\|the party]] made sure it was still stable, [[The Party/Viktor Malkovich\|Viktor]] asked if there was a way to shut off the spell. Issac refused to answer since he didn't want anyone to remember that he existed.)
+(x::Once the crystal was harvested and [[Other Information/Display Tags/The Party\|the party]] made sure it was still stable, [[The Party/Viktor Malkovich\|Viktor]] asked if there was a way to shut off the spell. [[Named Characters & Beasts/Issac Bennett\|Issac]] refused to answer since he didn't want anyone to remember that he existed.)
 
 (x::"I might have something you'd be interested in, Mr Isaac," said [[The Party/Viktor Malkovich\|Viktor]] in a sing-song voice. "How would you say your alchemy is?")
 
@@ -176,7 +176,7 @@ The negotiation turned tense when Isaac pulled a gun on Viktor to demand the via
 
 (x::"I would like everyone here to remember this. I would also quite like to visit you often. I am sure we have information we can share, and if you would like")
 
-(x::"Yeah, give me one then", Issac said, mind endly has is went ot grab the vial from [[The Party/Viktor Malkovich\|Viktor]]'s hand.)
+(x::"Yeah, give me one then", [[Named Characters & Beasts/Issac Bennett\|Issac]] said, mind endly has is went ot grab the vial from [[The Party/Viktor Malkovich\|Viktor]]'s hand.)
 
 (x::[[The Party/Viktor Malkovich\|Viktor]] pulled back out of reach, not quite trusting the scientist to keep up his end of the bargain. Isaac reaffirmed the deal, pulled out the advanced thunderguns from before, and pointed them at [[The Party/Viktor Malkovich\|Viktor]] before saying, "I think you're going to give me one of the vials now.")
 
@@ -222,23 +222,23 @@ The negotiation turned tense when Isaac pulled a gun on Viktor to demand the via
 
 (x::"Yeah you would have to be pretty careful with the timing")
 
-(x::Issac then gave him his card and explained that it would allow them to use the elevator and take it all the way up into the church on the surpass. Then, once they heard explosions, they would be able to cross the church door threshold and still remember everything.)
+(x::[[Named Characters & Beasts/Issac Bennett\|Issac]] then gave him his card and explained that it would allow them to use the elevator and take it all the way up into the church on the surpass. Then, once they heard explosions, they would be able to cross the church door threshold and still remember everything.)
 
 (x::"While we are leaving, how does this vial help you get home?" asked [[The Party/Viktor Malkovich\|Viktor]].)
 
-(x::"Oh wow, you really don't know, do you?" said Issac, amazed.)
+(x::"Oh wow, you really don't know, do you?" said [[Named Characters & Beasts/Issac Bennett\|Issac]], amazed.)
 
 (x::"No, I have been tempted to drink one, though." [[The Party/Viktor Malkovich\|Viktor]] replied.)
 
-(x::"So the gods have you know how gods work. They're basically like an infinite pool of man mana, you know, like magic." Issac began explaining, "Well, anything that relies on God's powers, if one were to drink that, they basically get unlimited magical capabilities for a very short amount of time.")
+(x::"So the gods have you know how gods work. They're basically like an infinite pool of man mana, you know, like magic." [[Named Characters & Beasts/Issac Bennett\|Issac]] began explaining, "Well, anything that relies on God's powers, if one were to drink that, they basically get unlimited magical capabilities for a very short amount of time.")
 
 (x::[[Other Information/Display Tags/The Party\|The party]] were stunned into silence.)
 
 (x::"If I use this, my ability to travel through time, I could do it infinitely. I could go wherever I want for a very short amount of time proablly no  longer than 30 seconds")
 
-(x::After some further explanations, Aidean held up a note and asked if the scientist knew anything about it. To which Issac said that it would be best to talk to [[Named Characters & Beasts/Selene\|Selene]] about it. [[The Party/Viktor Malkovich\|Viktor]] reached out his hand to shake Issac's, who returned the gesture before reaching into his pocket and handing [[The Party/Viktor Malkovich\|Viktor]] a white tablet, explaining that it could cure any pain once ingested, which made [[The Party/Viktor Malkovich\|Viktor]] extremely intrigued by how it worked.)
+(x::After some further explanations, Aidean held up a note and asked if the scientist knew anything about it. To which [[Named Characters & Beasts/Issac Bennett\|Issac]] said that it would be best to talk to [[Named Characters & Beasts/Selene\|Selene]] about it. [[The Party/Viktor Malkovich\|Viktor]] reached out his hand to shake [[Named Characters & Beasts/Issac Bennett\|Issac]]'s, who returned the gesture before reaching into his pocket and handing [[The Party/Viktor Malkovich\|Viktor]] a white tablet, explaining that it could cure any pain once ingested, which made [[The Party/Viktor Malkovich\|Viktor]] extremely intrigued by how it worked.)
 
-(x::[[Other Information/Display Tags/The Party\|The party]] then began to get ready to leave; Issac told them they had two minutes to get out of the cave system. Once they were ready, they bolted for the elevator. Once it started moving, they heard a loud voice say, "Self-destruct sequence activated. Explosion in T-Minus 60 seconds". The voice made [[The Party/Viktor Malkovich\|Viktor]] and [[The Party/Halfbie\|Halfbie]] wonder whether it came from a [[Admin/Spells/Magic Mouth\|magic mouth]] spell or something else. In the end, they agreed it was kind of future magic that they weren't aware of.)
+(x::[[Other Information/Display Tags/The Party\|The party]] then began to get ready to leave; [[Named Characters & Beasts/Issac Bennett\|Issac]] told them they had two minutes to get out of the cave system. Once they were ready, they bolted for the elevator. Once it started moving, they heard a loud voice say, "Self-destruct sequence activated. Explosion in T-Minus 60 seconds". The voice made [[The Party/Viktor Malkovich\|Viktor]] and [[The Party/Halfbie\|Halfbie]] wonder whether it came from a [[Admin/Spells/Magic Mouth\|magic mouth]] spell or something else. In the end, they agreed it was kind of future magic that they weren't aware of.)
 
 (x::[[Other Information/Display Tags/The Party\|The party]] then rose from the elevator and made it to the church entrance, practically pulling Selbene along with them. Once they began hearing explosions, everyone but [[The Party/Viktor Malkovich\|Viktor]] crossed the threshold; only after he verified they still remembered the laboratory did he cross too.)
 

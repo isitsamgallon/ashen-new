@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/other-information/races/vampire/","updated":"2026-12-24T15:00:15.634+00:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/other-information/races/vampire/","updated":"2026-12-26T11:40:05.417+00:00","dg-note-properties":{}}
 ---
 
 
@@ -45,6 +45,9 @@ Vampires enjoyed finer things in unlife and engaged in decadent behaviour, often
 
 Vampires are very family-oriented and will often go to extreme measures and acts because that is what their family has told them to do. 
 
+### The Vampire's Curse
+
+
 ### History
 - [[The Party/Dead/Kal The Korrigan †\|Kal The Korrigan †]] befriended a small group of vampires in [[Session Notes/04 Ignatius Beckons/Session 35\|Session 35]]
 - A large group of vampires helped [[The Party/Halfbie\|Halfbie]] when they absorbed the [[Gods & Heralds/Vaelrith/Fragment Of Vaelrith\|Fragment Of Vaelrith]] in [[Session Notes/04 Ignatius Beckons/Session 37\|Session 37]]
@@ -61,5 +64,6 @@ Vampires are very family-oriented and will often go to extreme measures and acts
 - [[Named Characters & Beasts/The Manner\|The Manner]]
 - [[Named Characters & Beasts/The Mouth\|The Mouth]]
 - [[Named Characters & Beasts/Veranius\|Veranius]]
+- [[Named Characters & Beasts/Issac Bennett\|Issac Bennett]]
 
 { .block-language-dataview}

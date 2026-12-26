@@ -110,7 +110,6 @@ Humans were the primary fighting force during [[History & Events/The Sundering\|
 - [[Named Characters & Beasts/Tangy\|Tangy]]
 - [[Named Characters & Beasts/Terence Witherfeather\|Terence Witherfeather]]
 - [[Named Characters & Beasts/Tish\|Tish]]
-- [[Named Characters & Beasts/Issac Bennett\|Issac Bennett]]
 - [[The Party/Aiden Knight\|Aiden Knight]]
 - [[The Party/Other Party Members/Steve Ulan\|Steve Ulan]]
 

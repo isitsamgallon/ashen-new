@@ -295,11 +295,11 @@ This is a read-only version of the Ashen Campaign Vault, designed to make findin
 
 
 ### Recently Modified
+- [[Named Characters & Beasts/Issac Bennett\|Issac Bennett]]
+- [[Other Information/Races/Vampire\|Vampire]]
+- [[Session Notes/09 Dangerous Deities/Session 73\|Session 73]]
 - [[Session Notes/09 Dangerous Deities/Session 72\|Session 72]]
 - [[Admin/Templates/New Session\|New Session]]
-- [[Session Notes/09 Dangerous Deities/Session 73\|Session 73]]
-- [[Other Information/Unique Items/Vial of Dragon's Blood\|Vial of Dragon's Blood]]
-- [[Named Characters & Beasts/Important Characters/Marcel\|Marcel]]
 
 { .block-language-dataview}
 
@@ -318,7 +318,6 @@ This is a read-only version of the Ashen Campaign Vault, designed to make findin
 ### Tagged as Having Incomplete Or Out-of-Date Information
 | Note                                                                 | Date of Tagging    |
 | -------------------------------------------------------------------- | ------------------ |
-| [[Named Characters & Beasts/Issac Bennett\|Issac Bennett]]        | December 08, 2026  |
 | [[Named Characters & Beasts/Important Characters/Marcel\|Marcel]] | December 24, 2026  |
 | [[Named Characters & Beasts/Alfred Go Fish\|Alfred Go Fish]]      | June 06, 2026      |
 | [[Session Notes/09 Dangerous Deities/Session 72\|Session 72]]     | December 26, 2026  |
