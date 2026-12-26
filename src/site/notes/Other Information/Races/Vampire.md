@@ -55,6 +55,7 @@ Vampires are very family-oriented and will often go to extreme measures and acts
 ### Known Vampires
 - [[Named Characters & Beasts/Calathus\|Calathus]]
 - [[Named Characters & Beasts/Cosmo\|Cosmo]]
+- [[Named Characters & Beasts/Issac Bennett\|Issac Bennett]]
 - [[Named Characters & Beasts/Important Characters/Marcel\|Marcel]]
 - [[Named Characters & Beasts/Mm\|Mm]]
 - [[Named Characters & Beasts/Selene\|Selene]]
@@ -64,6 +65,5 @@ Vampires are very family-oriented and will often go to extreme measures and acts
 - [[Named Characters & Beasts/The Manner\|The Manner]]
 - [[Named Characters & Beasts/The Mouth\|The Mouth]]
 - [[Named Characters & Beasts/Veranius\|Veranius]]
-- [[Named Characters & Beasts/Issac Bennett\|Issac Bennett]]
 
 { .block-language-dataview}

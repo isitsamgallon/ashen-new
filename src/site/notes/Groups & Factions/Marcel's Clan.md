@@ -17,12 +17,12 @@
 >  ##### Key Members
 >   | File                                                          | Gender | Age     | Race    |
 >  | ------------------------------------------------------------- | ------ | ------- | ------- |
+>  | [[Named Characters & Beasts/Issac Bennett\|Issac Bennett]] | Male   | Adult   | Vampire |
 >  | [[Named Characters & Beasts/The Ear\|The Ear]]             | Male   | Unknown | Vampire |
 >  | [[Named Characters & Beasts/The Eyes\|The Eyes]]           | Female | Unknown | Vampire |
 >  | [[Named Characters & Beasts/The Hand\|The Hand]]           | Male   | Unknown | Vampire |
 >  | [[Named Characters & Beasts/The Manner\|The Manner]]       | Female | Unknown | Vampire |
 >  | [[Named Characters & Beasts/The Mouth\|The Mouth]]         | Male   | Unknown | Vampire |
->  | [[Named Characters & Beasts/Issac Bennett\|Issac Bennett]] | Male   | Adult   | Vampire |
 >  
 { .block-language-dataview}
 

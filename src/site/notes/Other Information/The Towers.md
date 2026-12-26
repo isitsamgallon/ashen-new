@@ -18,6 +18,7 @@
 >| ------------------------------------------------------------------------------------------ | -------------- |
 >| [[Other Information/Forge of the Astral Blades/locations/The Elderwood\|The Elderwood]] | Destroyed      |
 >| [[Locations/The Desert/Ember Peak\|Ember Peak]]                                         | Unknown        |
+>| [[Locations/The Deadlands/Le Deuxieme Fils\|Le Deuxieme Fils]]                          | Destroyed      |
 >| [[Locations/The Deadlands/Celui D'origine\|Celui D'origine]]                            | Destroyed      |
 >| [[Locations/The Dawn Empire/The All-Father Temple\|The All-Father Temple]]              | Destroyed      |
 >| [[Locations/The Dawn Empire/Steelwick/Iron Forge\|Iron Forge]]                          | Still Standing |
@@ -28,7 +29,6 @@
 >| [[Locations/Ehobel/Saleh Tower\|Saleh Tower]]                                           | Still Standing |
 >| [[Locations/Ehobel/Ishnmel/Ishnmel\|Ishnmel]]                                           | Destroyed      |
 >| [[Locations/Ehobel/Horith Tower\|Horith Tower]]                                         | Still Standing |
->| [[Locations/The Deadlands/Le Deuxieme Fils\|Le Deuxieme Fils]]                          | Destroyed      |
 >
 { .block-language-dataview}
 
