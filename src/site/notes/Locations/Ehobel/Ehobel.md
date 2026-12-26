@@ -17,21 +17,21 @@
 >   | File                                                                       | Discovery Status |
 >  | -------------------------------------------------------------------------- | ---------------- |
 >  | [[Locations/Goldpass Bridge\|Goldpass Bridge]]                          | Discovered       |
->  | [[Locations/Ehobel/Yren\|Yren]]                                         | Discovered       |
+>  | [[Locations/Ehobel/Nas Anor\|Nas Anor]]                                 | Discovered       |
 >  | [[Locations/Ehobel/Saleh Tower\|Saleh Tower]]                           | Discovered       |
+>  | [[Locations/Ehobel/Yren\|Yren]]                                         | Discovered       |
 >  | [[Locations/Ehobel/Vulwin Slave Company\|Vulwin Slave Company]]         | Undiscovered     |
 >  | [[Locations/Ehobel/Renabel\|Renabel]]                                   | Undiscovered     |
->  | [[Locations/Ehobel/Nas Anor\|Nas Anor]]                                 | Discovered       |
 >  | [[Locations/Ehobel/Jassin Slave Company\|Jassin Slave Company]]         | Undiscovered     |
+>  | [[Locations/Ehobel/Irs Thalor\|Irs Thalor]]                             | Undiscovered     |
 >  | [[Locations/Ehobel/Ishnmel/Wooden Hearth Inn\|Wooden Hearth Inn]]       | Discovered       |
 >  | [[Locations/Ehobel/Ishnmel/The Tower of Ishnmel\|The Tower of Ishnmel]] | Discovered       |
 >  | [[Locations/Ehobel/Ishnmel/Ishnmel\|Ishnmel]]                           | Discovered       |
->  | [[Locations/Ehobel/Irs Thalor\|Irs Thalor]]                             | Undiscovered     |
 >  | [[Locations/Ehobel/Horith Tower\|Horith Tower]]                         | Undiscovered     |
 >  | [[Locations/Ehobel/Enelion/Enelion\|Enelion]]                           | Discovered       |
 >  | [[Locations/Ehobel/Enelion/Enelion Town Inn\|Enelion Town Inn]]         | Discovered       |
->  | [[Locations/Ehobel/Caalona\|Caalona]]                                   | Discovered       |
 >  | [[Locations/Ehobel/Cyran Slave Company\|Cyran Slave Company]]           | Discovered       |
+>  | [[Locations/Ehobel/Caalona\|Caalona]]                                   | Discovered       |
 >  
 { .block-language-dataview}
 
@@ -70,8 +70,8 @@ At least four wars have occurred between the two empires, with the [[History & E
 | ------------------------------------------------------------------------------------------------------------------------------- | --------- | ------- |
 | [[Named Characters & Beasts/Pour\|Pour]]                                                                                     | Ishnmel   | Alive   |
 | [[Named Characters & Beasts/Ms. Adrei\|Ms. Adrei]]                                                                           | \-        | Alive   |
-| [[Named Characters & Beasts/Important Characters/Obeus Yelris\|Obeus Yelris]]                                                | Ishnmel   | Alive   |
 | [[Named Characters & Beasts/Illusion Master\|Illusion Master]]                                                               | Caalona   | Alive   |
+| [[Named Characters & Beasts/Important Characters/Obeus Yelris\|Obeus Yelris]]                                                | Ishnmel   | Alive   |
 | [[Named Characters & Beasts/Historically Significant  Characters/The Sundering Characters/Ashira Yelris †\|Ashira Yelris †]] | Ishnmel   | Dead    |
 | [[Named Characters & Beasts/Grom\|Grom]]                                                                                     | \-        | Unknown |
 | [[Named Characters & Beasts/Folre Enelion IV Esquire\|Folre Enelion IV Esquire]]                                             | Enelion   | Alive   |

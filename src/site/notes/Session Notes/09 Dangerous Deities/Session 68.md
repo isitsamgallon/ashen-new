@@ -163,33 +163,33 @@ That night, the party was surrounded by hundreds of vampires from the Crimson Va
 
 (x::[[The Party/Viktor Malkovich\|Viktor]] surmised that all they needed to do was get to the church, and then they could all hide in the hidden room behind the bookcase. The only problem was that an entire swarm of vampires stood between them and the church. After various plans to create distractions or to convince the horde to leave failed, [[The Party/Viktor Malkovich\|Viktor]] surmised that their best bet would be to keep resting so they could fight in top condition. [[The Party/Viktor Malkovich\|Viktor]] and many of [[Other Information/Display Tags/The Party\|the party]] went back to sleep.)
 
-(x::[[The Party/Halfbie\|Halfbie]] stayed up to keep watch in case anything interesting happened. A few hours later, a [[Named Characters & Beasts/Important Characters/Selene\|woman]][2^] on a skeletal horse arrived towards the back of the pack of vampires. She wore an elegant, long red satin dress. She had long black hair and a tiara with a vial of blood attached to it, sitting atop her head. After watching them for a moment, she jumped off her horse and confidently walked toward them. All the vampires nearby moved to make a path for the lady as they saluted her.)
+(x::[[The Party/Halfbie\|Halfbie]] stayed up to keep watch in case anything interesting happened. A few hours later, a [[Named Characters & Beasts/Selene\|woman]][2^] on a skeletal horse arrived towards the back of the pack of vampires. She wore an elegant, long red satin dress. She had long black hair and a tiara with a vial of blood attached to it, sitting atop her head. After watching them for a moment, she jumped off her horse and confidently walked toward them. All the vampires nearby moved to make a path for the lady as they saluted her.)
 
-(x::Approaching the [[Admin/Spells/Leomund's Tiny Hut\|hut]], the [[Named Characters & Beasts/Important Characters/Selene\|woman]] cocks her head before walking straight through the wall of force. Walking casually through the barrier made everyone inside panic.)
+(x::Approaching the [[Admin/Spells/Leomund's Tiny Hut\|hut]], the [[Named Characters & Beasts/Selene\|woman]] cocks her head before walking straight through the wall of force. Walking casually through the barrier made everyone inside panic.)
 
 (x::"Hi Queen, hey, uh, you just walked in. That's really cool and fine," said [[The Party/Mordecai Reverence\|Mordecai]]. "How are you?")
 
-(x::"Well, how are you?" the [[Named Characters & Beasts/Important Characters/Selene\|woman]] replied with a practised smile.)
+(x::"Well, how are you?" the [[Named Characters & Beasts/Selene\|woman]] replied with a practised smile.)
 
 (x::"We're not really locals to the area")
 
-(x::"I can tell," [[Named Characters & Beasts/Important Characters/Selene\|she]] said passively. "Typically this is the point where you'd be grovelling at my feet for salvation.")
+(x::"I can tell," [[Named Characters & Beasts/Selene\|she]] said passively. "Typically this is the point where you'd be grovelling at my feet for salvation.")
 
 (x::"I must say you look fantastic. Where did you get the fabric from?")
 
-(x::"It's Spider silk", [[Named Characters & Beasts/Important Characters/Selene\|she]] said.)
+(x::"It's Spider silk", [[Named Characters & Beasts/Selene\|she]] said.)
 
-(x::[[The Party/Halfbie\|Halfbie]] took this as their shot to take control of the situation by casting Geas. With the help of [[The Party/Mordecai Reverence\|Mordecai]] and Aiden, [[Named Characters & Beasts/Important Characters/Selene\|she]] was successfully ensnared in the spell. [[The Party/Halfbie\|Halfbie]] gave the following command: "Leave this party unharmed and take this group of vampires with you to Merrihallows")
+(x::[[The Party/Halfbie\|Halfbie]] took this as their shot to take control of the situation by casting Geas. With the help of [[The Party/Mordecai Reverence\|Mordecai]] and Aiden, [[Named Characters & Beasts/Selene\|she]] was successfully ensnared in the spell. [[The Party/Halfbie\|Halfbie]] gave the following command: "Leave this party unharmed and take this group of vampires with you to Merrihallows")
 
-(x::[[Named Characters & Beasts/Important Characters/Selene\|she]] laughed for a moment, recognising the spell quickly. "oh [[The Party/Halfbie\|halfbie]], I thought you had recognised me from when I helped you earlier. No matter, you should know this spell doesn't work if it would lead to my death.")
+(x::[[Named Characters & Beasts/Selene\|she]] laughed for a moment, recognising the spell quickly. "oh [[The Party/Halfbie\|halfbie]], I thought you had recognised me from when I helped you earlier. No matter, you should know this spell doesn't work if it would lead to my death.")
 
 (x::"Well, I do recognise you now, but the spell is still in effect, i never said you couldn't take breaks along the way. You have a month to carry out my order.")
 
 (x::"I don't lead this tribe; how will I be able to make them come with me? Do you expect me to bring them along by force?")
 
-(x::"That sounds like something for you to decide." [[The Party/Halfbie\|Halfbie]] said with a smile as [[Named Characters & Beasts/Important Characters/Selene\|she]] let out a large sigh before leaving [[Admin/Spells/Leomund's Tiny Hut\|Leomund's Tiny Hut]] and calling to the group to follow her. All of them refused her immediately, so she pulled out her sword and attacked the nearest [[Other Information/Races/Vampire\|vampire]].)
+(x::"That sounds like something for you to decide." [[The Party/Halfbie\|Halfbie]] said with a smile as [[Named Characters & Beasts/Selene\|she]] let out a large sigh before leaving [[Admin/Spells/Leomund's Tiny Hut\|Leomund's Tiny Hut]] and calling to the group to follow her. All of them refused her immediately, so she pulled out her sword and attacked the nearest [[Other Information/Races/Vampire\|vampire]].)
 
-(x::Chaos erupted as every [[Other Information/Races/Vampire\|vampire]] charged at [[Named Characters & Beasts/Important Characters/Selene\|her]]. [[The Party/Halfbie\|Halfbie]] quickly got everyone up and told them this was their chance to run for the church. They then cast dimensional door and picked up the still sleeping [[The Party/Viktor Malkovich\|Viktor]] and teleported in front of the bookcase. [[The Party/Mordecai Reverence\|Mordecai]], [[The Party/Wurinn Fuuldrusch\|Drache]] and Aiden all ran as fast as they could.)
+(x::Chaos erupted as every [[Other Information/Races/Vampire\|vampire]] charged at [[Named Characters & Beasts/Selene\|her]]. [[The Party/Halfbie\|Halfbie]] quickly got everyone up and told them this was their chance to run for the church. They then cast dimensional door and picked up the still sleeping [[The Party/Viktor Malkovich\|Viktor]] and teleported in front of the bookcase. [[The Party/Mordecai Reverence\|Mordecai]], [[The Party/Wurinn Fuuldrusch\|Drache]] and Aiden all ran as fast as they could.)
 
 (x::As they arrived at the main hall, they found an old-looking [[Other Information/Classes/wizard\|wizard]] waiting for them in a corridor that hadn't been there the last time they went to the church. "Get in if you want to live." [[The Party/Mordecai Reverence\|Mordecai]] used [[Admin/Spells/Telepathy\|telepathy]] to tell [[The Party/Halfbie\|Halfbie]] and [[The Party/Viktor Malkovich\|Viktor]] to come downstairs. Using Bigby's Hand, they picked up [[The Party/Viktor Malkovich\|Viktor]] and ran downstairs and into the corridor.)
 
@@ -198,7 +198,7 @@ That night, the party was surrounded by hundreds of vampires from the Crimson Va
 (x::[[Other Information/Display Tags/The Party\|The party]] stood in the darkness of the corridor, huffing for air.)
 
 # Trivia & Notes
-- (o:: [[The Party/Other Party Members/Meta/James Absolom\|James Absolom]] revealed that the [[Other Information/Races/Vampire\|Vampire]] in the red dress was called [[Named Characters & Beasts/Important Characters/Selene\|Selene]]. He also explained that her ability is to be able to analysis all the magic she sees and counter it.)
+- (o:: [[The Party/Other Party Members/Meta/James Absolom\|James Absolom]] revealed that the [[Other Information/Races/Vampire\|Vampire]] in the red dress was called [[Named Characters & Beasts/Selene\|Selene]]. He also explained that her ability is to be able to analysis all the magic she sees and counter it.)
 
 # Footnotes
 [^1]: [[The Party/Halfbie\|Halfbie]]'s plan was to cast wall of force as a slightly bigger dome and then use the 10 minute the wall of force could be active for to cast another [[Admin/Spells/Leomund's Tiny Hut\|Leomund's Tiny Hut]].

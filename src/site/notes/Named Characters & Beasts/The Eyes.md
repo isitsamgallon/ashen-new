@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/named-characters-and-beasts/the-eyes/","tags":["NPC"],"updated":"2026-09-10T17:26:02.679+01:00","dg-note-properties":{"tags":["NPC"],"Nation":"The Deadlands","town":"Marcel's Crypt","icon":"npc","Status":"Alive","age":"Unknown","race":"Vampire/Fae","gender":"Female","faction":["Marcel's Clan"],"aliases":["The Eye"],"role":"The Ear","pronouns":"She/Her"}}
+{"dg-publish":true,"permalink":"/named-characters-and-beasts/the-eyes/","tags":["NPC"],"updated":"2026-12-24T15:00:43.895+00:00","dg-note-properties":{"tags":["NPC"],"Nation":"The Deadlands","town":"Marcel's Crypt","icon":"npc","Status":"Alive","age":"Unknown","race":"Vampire","gender":"Female","faction":["Marcel's Clan"],"aliases":["The Eye"],"role":"The Ear","pronouns":"She/Her"}}
 ---
 
 > [!infobox]
@@ -12,7 +12,7 @@
 > | Pronouns | She/Her |
 > | Occupation | The Ear |
 > | Associated Groups | Marcel's Clan |
-> | Race | Vampire/Fae |
+> | Race | Vampire |
 > | Age | Unknown |
 > | Languages | Common | 
 > | Nationality | The Deadlands | 
@@ -25,7 +25,7 @@
 > | Type | Stat |
 > | :----: | --- |
 > | First Mention  |  <span><span>-</span></span> |
-> | Last Mention |  <span><span>-</span></span> |
+> | Last Mention |  <span><span><a class="internal-link" href="Session Notes/09 Dangerous Deities/Session 72.md" data-href="Session Notes/09 Dangerous Deities/Session 72.md" aria-label="Session Notes/09 Dangerous Deities/Session 72.md" data-tooltip-position="top" target="_blank" rel="noopener nofollow">Session 72</a></span></span> |
 
 
 ### Overview

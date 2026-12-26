@@ -16,12 +16,12 @@
 >  ##### Cities & Towns 
 >   | File                                                                    | Discovery Status |
 >  | ----------------------------------------------------------------------- | ---------------- |
->  | [[Locations/The Deadlands/Le Vole Du Diable\|Le Vole Du Diable]]     | Undiscovered     |
 >  | [[Locations/The Deadlands/Le Deuxieme Fils\|Le Deuxieme Fils]]       | Discovered       |
+>  | [[Locations/The Deadlands/Le Vole Du Diable\|Le Vole Du Diable]]     | Undiscovered     |
 >  | [[Locations/The Deadlands/La Troisième Fille\|La Troisième Fille]]   | Undiscovered     |
+>  | [[Locations/The Deadlands/La Luxure d'Abysse\|La Luxure d'Abysse]]   | Undiscovered     |
 >  | [[Locations/The Deadlands/La Garde De Nuit\|La Garde De Nuit]]       | Undiscovered     |
 >  | [[Locations/The Deadlands/la Baroud D'honneur\|la Baroud D'honneur]] | Undiscovered     |
->  | [[Locations/The Deadlands/La Luxure d'Abysse\|La Luxure d'Abysse]]   | Undiscovered     |
 >  | [[Locations/The Deadlands/Celui D'origine\|Celui D'origine]]         | Discovered       |
 >  | [[Locations/The Deadlands/l'Ombre Dépravée\|l'Ombre Dépravée]]       | Discovered       |
 >  

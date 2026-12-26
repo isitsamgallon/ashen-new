@@ -3,7 +3,7 @@
 ---
 
 ### Overview
-The Hometown of [[Named Characters & Beasts/Important Characters/Selene\|Selene]].
+The Hometown of [[Named Characters & Beasts/Selene\|Selene]].
 
 ### History & Mentions
 | §                                                                | Interactions                                                                                                                                                                                                                                                                                                                                                                        |

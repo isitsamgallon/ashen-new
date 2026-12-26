@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/named-characters-and-beasts/the-manner/","tags":["NPC"],"updated":"2026-09-10T17:26:26.974+01:00","dg-note-properties":{"tags":["NPC"],"Nation":"The Deadlands","town":"Marcel's Crypt","icon":"npc","Status":"Alive","age":"Unknown","race":"Vampire/Fae","gender":"Female","faction":["Marcel's Clan"],"aliases":null,"role":"The Manner","pronouns":"He/ Him"}}
+{"dg-publish":true,"permalink":"/named-characters-and-beasts/the-manner/","tags":["NPC"],"updated":"2026-12-24T15:00:56.404+00:00","dg-note-properties":{"tags":["NPC"],"Nation":"The Deadlands","town":"Marcel's Crypt","icon":"npc","Status":"Alive","age":"Unknown","race":"Vampire","gender":"Female","faction":["Marcel's Clan"],"aliases":null,"role":"The Manner","pronouns":"He/ Him"}}
 ---
 
 > [!infobox]
@@ -12,7 +12,7 @@
 > | Pronouns | He/ Him |
 > | Occupation | The Manner |
 > | Associated Groups | Marcel's Clan |
-> | Race | Vampire/Fae |
+> | Race | Vampire |
 > | Age | Unknown |
 > | Languages | Common | 
 > | Nationality | The Deadlands | 
